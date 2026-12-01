@@ -1,0 +1,21 @@
+{
+  "script": "src/04_evaluate.py",
+  "status": "complete",
+  "evaluated": true,
+  "merged_rows": 200,
+  "scored_rows": 198,
+  "exclusions": {
+    "count": 2,
+    "ids": [
+      1202315,
+      1233727
+    ],
+    "reason": "Missing expert primary-problem labels",
+    "authorized_by": "User explicitly approved scoring the remaining 198 reports",
+    "predictions_unchanged": true,
+    "log": "results/evaluation_exclusions.csv"
+  },
+  "prediction_lock_hash_matches": true,
+  "source_hashes_unchanged": true,
+  "summary": "results/evaluation_summary.json"
+}

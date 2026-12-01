@@ -1,0 +1,384 @@
+{
+  "script": "src/07_evaluate_replication.py",
+  "run_utc": "2026-12-01T10:05:17.616178+00:00",
+  "mapping_source": "src/04_evaluate.py",
+  "class_order": [
+    "Human Factors",
+    "Aircraft",
+    "Weather",
+    "Procedure",
+    "Other"
+  ],
+  "mapping": {
+    "Human Factors": "Human Factors",
+    "Aircraft": "Aircraft",
+    "Incorrect / Not Installed / Unavailable Part": "Aircraft",
+    "Software and Automation": "Aircraft",
+    "Weather": "Weather",
+    "Procedure": "Procedure",
+    "Chart Or Publication": "Procedure",
+    "Company Policy": "Procedure",
+    "MEL": "Procedure",
+    "Manuals": "Procedure",
+    "Environment - Non Weather Related": "Other",
+    "Airport": "Other",
+    "Airspace Structure": "Other",
+    "ATC Equipment / Nav Facility / Buildings": "Other",
+    "Equipment / Tooling": "Other",
+    "Staffing": "Other",
+    "Ambiguous": "Other"
+  },
+  "unmapped_nonblank_label_fallback": "Other",
+  "unmapped_raw_labels": {},
+  "raw_label_counts": {
+    "Human Factors": 70,
+    "Aircraft": 48,
+    "Weather": 12,
+    "Environment - Non Weather Related": 5,
+    "Procedure": 22,
+    "Ambiguous": 18,
+    "Company Policy": 8,
+    "Equipment / Tooling": 2,
+    "ATC Equipment / Nav Facility / Buildings": 3,
+    "Airport": 3,
+    "Chart Or Publication": 2,
+    "Airspace Structure": 2,
+    "Staffing": 1,
+    "MEL": 2
+  },
+  "scored_evaluation": {
+    "n": 198,
+    "excluded_acns": [
+      1202315,
+      1233727
+    ],
+    "original": {
+      "overall": {
+        "n": 198,
+        "correct": 141,
+        "errors": 57,
+        "accuracy": 0.7121212121212122,
+        "error_rate": 0.2878787878787879,
+        "macro_f1": 0.65694157420769,
+        "weighted_f1": 0.6953055164213101
+      },
+      "per_class": {
+        "Human Factors": {
+          "precision": 0.6666666666666666,
+          "recall": 0.8857142857142857,
+          "f1": 0.7607361963190185,
+          "support": 70,
+          "predicted_count": 93,
+          "true_positives": 62,
+          "false_positives": 31,
+          "false_negatives": 8,
+          "errors_by_true_class": 8
+        },
+        "Aircraft": {
+          "precision": 0.7962962962962963,
+          "recall": 0.8958333333333334,
+          "f1": 0.8431372549019608,
+          "support": 48,
+          "predicted_count": 54,
+          "true_positives": 43,
+          "false_positives": 11,
+          "false_negatives": 5,
+          "errors_by_true_class": 5
+        },
+        "Weather": {
+          "precision": 0.75,
+          "recall": 0.5,
+          "f1": 0.6,
+          "support": 12,
+          "predicted_count": 8,
+          "true_positives": 6,
+          "false_positives": 2,
+          "false_negatives": 6,
+          "errors_by_true_class": 6
+        },
+        "Procedure": {
+          "precision": 0.7777777777777778,
+          "recall": 0.4117647058823529,
+          "f1": 0.5384615384615384,
+          "support": 34,
+          "predicted_count": 18,
+          "true_positives": 14,
+          "false_positives": 4,
+          "false_negatives": 20,
+          "errors_by_true_class": 20
+        },
+        "Other": {
+          "precision": 0.64,
+          "recall": 0.47058823529411764,
+          "f1": 0.5423728813559322,
+          "support": 34,
+          "predicted_count": 25,
+          "true_positives": 16,
+          "false_positives": 9,
+          "false_negatives": 18,
+          "errors_by_true_class": 18
+        }
+      },
+      "confusion_matrix": {
+        "rows": "mapped expert label",
+        "columns": "prediction",
+        "counts": [
+          [
+            62,
+            4,
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            43,
+            1,
+            1,
+            1
+          ],
+          [
+            3,
+            0,
+            6,
+            1,
+            2
+          ],
+          [
+            13,
+            3,
+            0,
+            14,
+            4
+          ],
+          [
+            13,
+            4,
+            0,
+            1,
+            16
+          ]
+        ]
+      }
+    },
+    "replication": {
+      "overall": {
+        "n": 198,
+        "correct": 146,
+        "errors": 52,
+        "accuracy": 0.7373737373737373,
+        "error_rate": 0.26262626262626265,
+        "macro_f1": 0.6937869781823771,
+        "weighted_f1": 0.7238068503585572
+      },
+      "per_class": {
+        "Human Factors": {
+          "precision": 0.6966292134831461,
+          "recall": 0.8857142857142857,
+          "f1": 0.779874213836478,
+          "support": 70,
+          "predicted_count": 89,
+          "true_positives": 62,
+          "false_positives": 27,
+          "false_negatives": 8,
+          "errors_by_true_class": 8
+        },
+        "Aircraft": {
+          "precision": 0.8,
+          "recall": 0.9166666666666666,
+          "f1": 0.8543689320388349,
+          "support": 48,
+          "predicted_count": 55,
+          "true_positives": 44,
+          "false_positives": 11,
+          "false_negatives": 4,
+          "errors_by_true_class": 4
+        },
+        "Weather": {
+          "precision": 0.7777777777777778,
+          "recall": 0.5833333333333334,
+          "f1": 0.6666666666666666,
+          "support": 12,
+          "predicted_count": 9,
+          "true_positives": 7,
+          "false_positives": 2,
+          "false_negatives": 5,
+          "errors_by_true_class": 5
+        },
+        "Procedure": {
+          "precision": 0.7619047619047619,
+          "recall": 0.47058823529411764,
+          "f1": 0.5818181818181818,
+          "support": 34,
+          "predicted_count": 21,
+          "true_positives": 16,
+          "false_positives": 5,
+          "false_negatives": 18,
+          "errors_by_true_class": 18
+        },
+        "Other": {
+          "precision": 0.7083333333333334,
+          "recall": 0.5,
+          "f1": 0.5862068965517241,
+          "support": 34,
+          "predicted_count": 24,
+          "true_positives": 17,
+          "false_positives": 7,
+          "false_negatives": 17,
+          "errors_by_true_class": 17
+        }
+      },
+      "confusion_matrix": {
+        "rows": "mapped expert label",
+        "columns": "prediction",
+        "counts": [
+          [
+            62,
+            4,
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            44,
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            7,
+            2,
+            1
+          ],
+          [
+            12,
+            3,
+            0,
+            16,
+            3
+          ],
+          [
+            11,
+            4,
+            0,
+            2,
+            17
+          ]
+        ]
+      }
+    }
+  },
+  "inter_run_comparison": {
+    "n": 200,
+    "agreements": 191,
+    "disagreements": 9,
+    "agreement_pct": 95.5,
+    "chance_agreement_pct": 31.6625,
+    "cohens_kappa": 0.934150356685568,
+    "confusion_matrix": {
+      "rows": "original prediction",
+      "columns": "replication prediction",
+      "counts": [
+        [
+          90,
+          0,
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          54,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          17,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          22
+        ]
+      ]
+    },
+    "ambiguity_marker": "Standalone uppercase AMBIGUOUS in the rationale",
+    "primary_ambiguity_grouping": "either_run",
+    "ambiguity": {
+      "either_run": {
+        "definition": "Either run",
+        "flagged": {
+          "n": 135,
+          "agreements": 127,
+          "disagreements": 8,
+          "disagreement_rate": 0.05925925925925926
+        },
+        "unflagged": {
+          "n": 65,
+          "agreements": 64,
+          "disagreements": 1,
+          "disagreement_rate": 0.015384615384615385
+        },
+        "flagged_minus_unflagged_percentage_points": 4.387464387464387,
+        "fisher_exact_two_sided_p_value": 0.2762005467174775
+      },
+      "original_run": {
+        "definition": "Original run",
+        "flagged": {
+          "n": 114,
+          "agreements": 106,
+          "disagreements": 8,
+          "disagreement_rate": 0.07017543859649122
+        },
+        "unflagged": {
+          "n": 86,
+          "agreements": 85,
+          "disagreements": 1,
+          "disagreement_rate": 0.011627906976744186
+        },
+        "flagged_minus_unflagged_percentage_points": 5.8547531619747035,
+        "fisher_exact_two_sided_p_value": 0.08075958716704443
+      },
+      "replication_run": {
+        "definition": "Replication run",
+        "flagged": {
+          "n": 127,
+          "agreements": 119,
+          "disagreements": 8,
+          "disagreement_rate": 0.06299212598425197
+        },
+        "unflagged": {
+          "n": 73,
+          "agreements": 72,
+          "disagreements": 1,
+          "disagreement_rate": 0.0136986301369863
+        },
+        "flagged_minus_unflagged_percentage_points": 4.929349584726567,
+        "fisher_exact_two_sided_p_value": 0.15922379880751933
+      }
+    }
+  },
+  "source_sha256": {
+    "predictions_200": "09ba91427f6e6fca5f77fb25852b84e3161a7b129d18e965ac9b782fd15fe7ff",
+    "predictions_200_replication": "44f359de846e3931c26c8a080baca47479f3d515ccc410ba7d1838f2f53db0a4",
+    "ground_truth_200": "c0b0a9468567e818ed410dcc943be22acaedf1e49b3e913fa5608c718f786fe8"
+  },
+  "verified_original_metrics_against_saved_evaluation": true
+}

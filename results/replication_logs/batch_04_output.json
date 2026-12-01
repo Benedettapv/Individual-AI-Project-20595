@@ -1,0 +1,127 @@
+[
+  {
+    "acn_num_ACN": 1318061,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The crew left the localizer for a visual circle, and its descent rate near terrain triggered the warning."
+  },
+  {
+    "acn_num_ACN": 1318541,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The marshaller directed the A319 to the 777 stopping point. An inoperative docking system and non-type-specific markings contributed."
+  },
+  {
+    "acn_num_ACN": 1325962,
+    "prediction": "Aircraft",
+    "rationale": "The left main gear failed to indicate lock after normal and emergency extension and collapsed on rollout."
+  },
+  {
+    "acn_num_ACN": 1330358,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. Maintenance omitted one of three MEL deactivation steps, leaving a spoiler able to float. Deferral ambiguity and weak cross-checks complicated detection."
+  },
+  {
+    "acn_num_ACN": 1335543,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. Operations did not relay that hot brakes had left the parking brake unset, and high winds started moving the aircraft and its chocks."
+  },
+  {
+    "acn_num_ACN": 1338341,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. Company training omitted key functions of the new chart app, and the published bulletin directed crews through a lengthy process for time-critical information."
+  },
+  {
+    "acn_num_ACN": 1352657,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The captain turned toward the usual deicing pad under expectation bias while workload and limited first officer support impaired the taxi cross-check."
+  },
+  {
+    "acn_num_ACN": 1353385,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The transferring sector failed to ensure the coordinated altitude, and the receiving controller initially dismissed the conflicting position report during high workload."
+  },
+  {
+    "acn_num_ACN": 1354442,
+    "prediction": "Aircraft",
+    "rationale": "The left inertial reference system failed, disengaging the autopilot and removing indications from the captain's displays."
+  },
+  {
+    "acn_num_ACN": 1360219,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. The facility's process repeatedly left controllers unaware that military airspace was active. A neighboring controller supplied the missing status during weather coordination."
+  },
+  {
+    "acn_num_ACN": 1366148,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. Automatic CPDLC transfer failed, and the crew discovered the missing logon after passing the reporting fix. The failing side of the link was unclear."
+  },
+  {
+    "acn_num_ACN": 1368053,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. Suspected fuel exhaustion stopped the engine. Available fuel appears to have fallen short of the crew's estimate, with actual burn and the delivered amount unresolved."
+  },
+  {
+    "acn_num_ACN": 1416161,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. Ground personnel apparently left the nose gear torque link disconnected after towing, and the crew continued after noticing sluggish steering without visually verifying the link."
+  },
+  {
+    "acn_num_ACN": 1416372,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The captain mismanaged descent and automation and disregarded monitoring calls during two unstable approaches. Late descent clearance added pressure."
+  },
+  {
+    "acn_num_ACN": 1416675,
+    "prediction": "Weather",
+    "rationale": "AMBIGUOUS. Taxiway ice caused a skid at very low speed, and the published poor-braking report understated conditions at the location."
+  },
+  {
+    "acn_num_ACN": 1417960,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. An onboard electrical failure disabled the radio and led to the return. Controller workload and scanning gaps contributed to the landing going unnoticed."
+  },
+  {
+    "acn_num_ACN": 1418615,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The cockpit crew did not verify the parking brake as directed by the QRH, and ground personnel removed the chocks without coordination or a tug attached."
+  },
+  {
+    "acn_num_ACN": 1419164,
+    "prediction": "Weather",
+    "rationale": "Wind shear forced a wings-level escape maneuver before the crew could turn to avoid the nearby prohibited airspace."
+  },
+  {
+    "acn_num_ACN": 1420902,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The crew accepted a high, fast visual approach and overshot the localizer while descending too low. A speed selection and monitoring lapse compounded the deviation."
+  },
+  {
+    "acn_num_ACN": 1426102,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The crew misjudged the reference location for minimum safe altitudes and descended near an obstacle on a night visual approach. Terrain and fatigue contributed."
+  },
+  {
+    "acn_num_ACN": 1433441,
+    "prediction": "Aircraft",
+    "rationale": "A faulty potable-water compressor produced smoke in the aft cabin."
+  },
+  {
+    "acn_num_ACN": 1436194,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. A light aircraft inadvertently entered Class B airspace and approached the arrival. The arrival's deferred TCAS reduced warning capability."
+  },
+  {
+    "acn_num_ACN": 1447163,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. Late approach-mode arming may have caused the missed intercept, and inadequate monitoring let the aircraft enter an unusual attitude in turbulent IMC."
+  },
+  {
+    "acn_num_ACN": 1448940,
+    "prediction": "Other",
+    "rationale": "Wake from the preceding B737 imposed an overpowering roll during the PC-12's departure."
+  },
+  {
+    "acn_num_ACN": 1448941,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The helicopter crew mistook a taxiway takeoff clearance for a runway departure and turned toward the runway as a fixed-wing aircraft departed."
+  }
+]

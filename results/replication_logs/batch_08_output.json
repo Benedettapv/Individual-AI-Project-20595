@@ -1,0 +1,127 @@
+[
+  {
+    "acn_num_ACN": 1818026,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The pilot began descending without clearance and went below the minimum vectoring altitude. The automated warning did not activate."
+  },
+  {
+    "acn_num_ACN": 1820651,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The pilots did not establish visual separation in a busy pattern, and garbled calls and an apparent pattern-altitude mismatch hindered detection."
+  },
+  {
+    "acn_num_ACN": 1821822,
+    "prediction": "Procedure",
+    "rationale": "The published engine-failure procedure did not give the crew a clear route for an engine failure below 7,200 feet on the assigned departure turn."
+  },
+  {
+    "acn_num_ACN": 1822426,
+    "prediction": "Aircraft",
+    "rationale": "A substantial engine coolant leak shortly after takeoff prompted an emergency landing."
+  },
+  {
+    "acn_num_ACN": 1822878,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The crew missed a hold-short instruction during high-workload rollout and entered the next taxiway after a blocked ground call."
+  },
+  {
+    "acn_num_ACN": 1825635,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. Traffic management did not sufficiently mitigate forecast sector overload and issued incompatible arrival-flow instructions across facilities while weather deviations added complexity."
+  },
+  {
+    "acn_num_ACN": 1828976,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The pilot entered the runway after receiving an IFR release without resuming CTAF monitoring or announcing entry. Delay and rising engine temperature added distraction."
+  },
+  {
+    "acn_num_ACN": 1829864,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. Opposite-direction landing traffic approached without a heard advisory call, and the departing crew continued climbing during avoidance into Class B airspace."
+  },
+  {
+    "acn_num_ACN": 1835663,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. A strong chemical odor recurred in the aircraft during two approaches. The report did not establish the source."
+  },
+  {
+    "acn_num_ACN": 1839174,
+    "prediction": "Other",
+    "rationale": "AMBIGUOUS. Ground radar, communications and flight-data equipment outages impaired oceanic ATC, with inadequate backup coverage."
+  },
+  {
+    "acn_num_ACN": 1840527,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. A bleed duct fault led to automatic valve closure and cabin decompression. Contamination in the oxygen mask complicated the response."
+  },
+  {
+    "acn_num_ACN": 1845624,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The crew pushed without verifying receipt of the required final dangerous goods summary while distracted. The ramp agent reportedly could not send the final report."
+  },
+  {
+    "acn_num_ACN": 1852954,
+    "prediction": "Human Factors",
+    "rationale": "Improper non-emergency use of Guard blocked ATC transmissions and interrupted communications with the arrival controller."
+  },
+  {
+    "acn_num_ACN": 1853099,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The pilots landed in opposite directions without detecting each other in time by radio or visual scan. The reason the calls were missed was unclear."
+  },
+  {
+    "acn_num_ACN": 1858730,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. Gear, hydraulic and stabilizer indications after takeoff drove the return. A COM 1 failure delayed contact, and the clearance window was disputed."
+  },
+  {
+    "acn_num_ACN": 1861622,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. Tower moved the pilot toward the other runway's base with no recalled advisory about nearby traffic. Night conditions and an inoperative landing light complicated visual acquisition."
+  },
+  {
+    "acn_num_ACN": 1865349,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. Visible wear and hazing on the right engine fan blades prompted a maintenance check. Maintenance judged the wear normal, and the report established no performance fault."
+  },
+  {
+    "acn_num_ACN": 1867056,
+    "prediction": "Aircraft",
+    "rationale": "The green hydraulic system lost its fluid after takeoff. Responders found fluid on the right wing and main gear."
+  },
+  {
+    "acn_num_ACN": 1868240,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. The tower-closure contingency process left sector responsibility unclear and did not ensure automation setup, briefings or adequate staffing for the transfer."
+  },
+  {
+    "acn_num_ACN": 1868779,
+    "prediction": "Aircraft",
+    "rationale": "An abnormal engine start recurred on the second attempt, with excessive exhaust temperature and a reported engine fire."
+  },
+  {
+    "acn_num_ACN": 1869877,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The dispatcher reported possible confusion in flight planning and filing during the 5G transition. The report gives no specific error or causal mechanism."
+  },
+  {
+    "acn_num_ACN": 1871935,
+    "prediction": "Weather",
+    "rationale": "AMBIGUOUS. Snow and ice caused the aircraft to slide on a sloping taxiway with nil traction. Engine trouble followed the use of reverse thrust."
+  },
+  {
+    "acn_num_ACN": 1872089,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. The onboard radio altimeter briefly displayed an implausible low altitude at cruise levels. The crew suspected external 5G interference but could not verify it."
+  },
+  {
+    "acn_num_ACN": 1873313,
+    "prediction": "Aircraft",
+    "rationale": "A failed left engine fuel control unit caused an uncommanded increase in fan speed and prompted shutdown and diversion."
+  },
+  {
+    "acn_num_ACN": 1875049,
+    "prediction": "Other",
+    "rationale": "AMBIGUOUS. The aircraft struck a snow berm left inside the runway lights by off-center plowing. Flat light and a slightly left-of-center touchdown contributed."
+  }
+]

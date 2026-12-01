@@ -1,0 +1,8 @@
+{
+  "script": "src/03_validate_predictions.py",
+  "batch": 7,
+  "rows": 25,
+  "ids_match_expected_order": true,
+  "labels_valid": true,
+  "rationales_present": true
+}

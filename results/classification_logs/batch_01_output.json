@@ -1,0 +1,130 @@
+{
+  "batch": 1,
+  "records": [
+    {
+      "acn_num_ACN": 994070,
+      "predicted_problem": "Human Factors",
+      "rationale": "A misheard descent clearance and uncorrected readback led to descent below the cleared altitude; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 996943,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew confused the flight number with the altimeter setting and missed the discrepancy on the checklist; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 997454,
+      "predicted_problem": "Aircraft",
+      "rationale": "The right electrical bus failed to transfer correctly between engine, APU, and ground power."
+    },
+    {
+      "acn_num_ACN": 1002405,
+      "predicted_problem": "Human Factors",
+      "rationale": "The dispatcher refused to coordinate safer routing and alternates despite the captain's requests; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1004144,
+      "predicted_problem": "Other",
+      "rationale": "A near collision with a balloon startled the crew and disrupted compliance with the crossing restriction; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1011022,
+      "predicted_problem": "Procedure",
+      "rationale": "Conflicting maintenance paperwork and poorly communicated inspection requirements omitted a required brake inspection; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1018301,
+      "predicted_problem": "Aircraft",
+      "rationale": "A split hydraulic hose caused loss of green hydraulic pressure during climbout."
+    },
+    {
+      "acn_num_ACN": 1019071,
+      "predicted_problem": "Aircraft",
+      "rationale": "A failed fuel-inlet gasket caused an engine shutdown, although a maintenance installation error remained possible; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1019692,
+      "predicted_problem": "Human Factors",
+      "rationale": "The pilot descended without clearance into conflicting traffic during weather deviations with an incompletely explained emergency; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1028741,
+      "predicted_problem": "Human Factors",
+      "rationale": "The controller misjudged the arrival's wider turn and assigned an altitude that lost separation; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1030745,
+      "predicted_problem": "Procedure",
+      "rationale": "Repeatedly mixing published VNAV descents with vectors and rejoin instructions created an unsafe operating practice; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1042429,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew failed to provide the published advance notice that it could not fly a PRM approach."
+    },
+    {
+      "acn_num_ACN": 1043846,
+      "predicted_problem": "Human Factors",
+      "rationale": "The pilot omitted the mandatory crossing altitude from the briefing after leaving the EFB in an unsuitable view."
+    },
+    {
+      "acn_num_ACN": 1044438,
+      "predicted_problem": "Human Factors",
+      "rationale": "The pilot's aerobatic maneuvering without approach coordination possibly encroached on an airway near traffic; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1052633,
+      "predicted_problem": "Aircraft",
+      "rationale": "Asymmetric trailing-edge flap extension prevented normal approach configuration."
+    },
+    {
+      "acn_num_ACN": 1065803,
+      "predicted_problem": "Aircraft",
+      "rationale": "Multiple emergency slides were inoperative without corresponding cockpit fault indications."
+    },
+    {
+      "acn_num_ACN": 1079627,
+      "predicted_problem": "Aircraft",
+      "rationale": "The right engine suffered a severe in-flight failure during climb."
+    },
+    {
+      "acn_num_ACN": 1082103,
+      "predicted_problem": "Aircraft",
+      "rationale": "An apparently frozen throttle cable immobilized the number-two engine throttle."
+    },
+    {
+      "acn_num_ACN": 1082663,
+      "predicted_problem": "Procedure",
+      "rationale": "The company's assignment of identical call signs to simultaneous nearby flights created identification and communication conflicts."
+    },
+    {
+      "acn_num_ACN": 1091810,
+      "predicted_problem": "Aircraft",
+      "rationale": "The landing gear failed to extend using either normal controls or the emergency pump."
+    },
+    {
+      "acn_num_ACN": 1095976,
+      "predicted_problem": "Other",
+      "rationale": "Inadequate ground radar and radio coverage complicated terrain-clearance coordination between controllers; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1096602,
+      "predicted_problem": "Aircraft",
+      "rationale": "The nose gear failed to extend despite normal and emergency extension attempts; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1098189,
+      "predicted_problem": "Aircraft",
+      "rationale": "Yaw-damper and flap failures initiated unstable approaches and diversion, compounded by delayed diagnosis; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1111436,
+      "predicted_problem": "Human Factors",
+      "rationale": "Visual separation was lost and the controller delayed the separating vector while calling traffic."
+    },
+    {
+      "acn_num_ACN": 1116261,
+      "predicted_problem": "Aircraft",
+      "rationale": "The installed wire bundle could not meet the required clearance from the APU fuel line."
+    }
+  ]
+}

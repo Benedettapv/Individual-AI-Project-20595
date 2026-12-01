@@ -1,0 +1,20 @@
+{
+  "evaluation_script": "src/04_evaluate.py",
+  "heatmap": {
+    "file": "results/confusion_matrix.png",
+    "visually_reviewed": true,
+    "axis_orientation_correct": true,
+    "class_labels_and_count_annotations_readable": true,
+    "no_clipping_observed": true
+  },
+  "error_workbook": {
+    "file": "results/misclassified_cases.xlsx",
+    "round_trip_values_verified_by_evaluation_script": true,
+    "preview_range_reviewed": "Misclassified!A1:E3",
+    "headers_labels_and_rationales_readable": true,
+    "full_narratives_preserved": true,
+    "long_text_note": "Large row heights accommodate narratives in later columns; longest narratives can require formula-bar inspection.",
+    "renderer_note": "Preview and inspection were saved and reviewed; renderer returned status 1 after completion with a WASM MIME fallback warning.",
+    "workbook_modified_by_renderer": false
+  }
+}

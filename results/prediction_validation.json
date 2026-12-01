@@ -1,0 +1,34 @@
+{
+  "script": "src/03_validate_predictions.py",
+  "rows": 200,
+  "columns": [
+    "acn_num_ACN",
+    "predicted_problem",
+    "rationale"
+  ],
+  "batches": 8,
+  "batch_size": 25,
+  "random_state": 2910,
+  "exact_identifier_coverage": true,
+  "ascending_order": true,
+  "duplicate_ids": 0,
+  "missing_predictions": 0,
+  "missing_rationales": 0,
+  "invalid_labels": 0,
+  "example_overlap": 0,
+  "round_trip_equal": true,
+  "input_hash_unchanged": true,
+  "sample_reproduced_using_ids_only": true,
+  "raw_hash_unchanged": true,
+  "ground_truth_inspected": false,
+  "evaluation_performed": false,
+  "label_counts": {
+    "Human Factors": 95,
+    "Aircraft": 54,
+    "Other": 25,
+    "Procedure": 18,
+    "Weather": 8
+  },
+  "ambiguous_rows": 114,
+  "predictions_sha256": "09ba91427f6e6fca5f77fb25852b84e3161a7b129d18e965ac9b782fd15fe7ff"
+}

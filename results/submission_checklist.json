@@ -1,0 +1,262 @@
+{
+  "script": "src/05_independent_verify.py",
+  "all_required_files_present_and_nonempty": true,
+  "files": {
+    "README.md": {
+      "present": true,
+      "nonempty": true
+    },
+    "AGENTS.md": {
+      "present": true,
+      "nonempty": true
+    },
+    "plan.md": {
+      "present": true,
+      "nonempty": true
+    },
+    "codebook.md": {
+      "present": true,
+      "nonempty": true
+    },
+    "mistakes.md": {
+      "present": true,
+      "nonempty": true
+    },
+    "reflection.md": {
+      "present": true,
+      "nonempty": true
+    },
+    ".gitignore": {
+      "present": true,
+      "nonempty": true
+    },
+    "data/README.md": {
+      "present": true,
+      "nonempty": true
+    },
+    "data/raw/asrs_clean_raw.xlsx": {
+      "present": true,
+      "nonempty": true
+    },
+    "data/derived/codebook_example.xlsx": {
+      "present": true,
+      "nonempty": true
+    },
+    "data/derived/test_200_input.xlsx": {
+      "present": true,
+      "nonempty": true
+    },
+    "data/derived/ground_truth_200.xlsx": {
+      "present": true,
+      "nonempty": true
+    },
+    "data/derived/predictions_200.xlsx": {
+      "present": true,
+      "nonempty": true
+    },
+    "src/01_prepare_splits.py": {
+      "present": true,
+      "nonempty": true
+    },
+    "src/02_inspect_inputs.py": {
+      "present": true,
+      "nonempty": true
+    },
+    "src/03_validate_predictions.py": {
+      "present": true,
+      "nonempty": true
+    },
+    "src/04_evaluate.py": {
+      "present": true,
+      "nonempty": true
+    },
+    "src/05_independent_verify.py": {
+      "present": true,
+      "nonempty": true
+    },
+    "src/06_inspect_errors.py": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/split_validation.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/input_inspection.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/prediction_validation.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/analysis_choices.md": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/evaluation_metrics.txt": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/evaluation_summary.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/evaluation_status.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/evaluation_exclusions.csv": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/confusion_matrix.png": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/misclassified_cases.xlsx": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/error_analysis.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/error_analysis.txt": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/instructions.txt": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/run_metadata.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/workbook_visual_inspection.ndjson": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/workbook_visual_validation.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/error_workbook_inspection.ndjson": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/evaluation_visual_validation.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_01_input.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_01_output.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_01_validation.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_02_input.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_02_output.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_02_validation.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_03_input.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_03_output.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_03_validation.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_04_input.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_04_output.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_04_validation.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_05_input.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_05_output.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_05_validation.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_06_input.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_06_output.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_06_validation.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_07_input.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_07_output.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_07_validation.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_08_input.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_08_output.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/classification_logs/batch_08_validation.json": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/independent_verification.txt": {
+      "present": true,
+      "nonempty": true
+    },
+    "results/git_ignore_review.txt": {
+      "present": true,
+      "nonempty": true
+    }
+  },
+  "ignore_rules_passed": true,
+  "raw_and_prediction_workbooks_unchanged": true,
+  "pushed_to_github": false,
+  "scope": "File presence and integrity only; does not certify completion of every course procedure described in plan.md"
+}

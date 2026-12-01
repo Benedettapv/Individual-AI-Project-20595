@@ -1,0 +1,127 @@
+[
+  {
+    "acn_num_ACN": 1121156,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. Ground maintenance removed the chocks without notifying the crew, which had neither set the parking brake nor verified tug attachment."
+  },
+  {
+    "acn_num_ACN": 1121607,
+    "prediction": "Human Factors",
+    "rationale": "ATC omitted a traffic advisory about the nearby Citation before the crew received the descent resolution advisory."
+  },
+  {
+    "acn_num_ACN": 1124344,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. The display select panel was installed upside down. Its symmetrical appearance and limited early use delayed detection."
+  },
+  {
+    "acn_num_ACN": 1124988,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. The FMGC indicated an on-profile descent despite the impending MAYOS crossing miss and flagged it too late. The suspected software cause was unconfirmed."
+  },
+  {
+    "acn_num_ACN": 1128602,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. Recurrent engine compressor stalls caused the return. Maintenance had cleared an earlier report, and the QRH concern arose during the return."
+  },
+  {
+    "acn_num_ACN": 1138591,
+    "prediction": "Aircraft",
+    "rationale": "The left engine quit on the takeoff roll and prompted the rejected takeoff."
+  },
+  {
+    "acn_num_ACN": 1166655,
+    "prediction": "Other",
+    "rationale": "AMBIGUOUS. Ground-based conflict and replay tools gave materially different separation distances after a converging maneuver, leaving the measured loss in dispute."
+  },
+  {
+    "acn_num_ACN": 1170002,
+    "prediction": "Other",
+    "rationale": "Unreliable ground coordination landlines prevented timely contact with the neighboring ATC facility."
+  },
+  {
+    "acn_num_ACN": 1170530,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. The FMS dropped the prescribed right turn from its active track and commanded a left turn after a rapid climb. The departure design may have contributed."
+  },
+  {
+    "acn_num_ACN": 1173978,
+    "prediction": "Aircraft",
+    "rationale": "An aileron servo fault produced a flight control alert after the aircraft rolled slightly left."
+  },
+  {
+    "acn_num_ACN": 1189445,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. The NOTAM allowed broader runway use than intended, and the standing mowing coordination policy added uncertainty about when the safety area should be cleared."
+  },
+  {
+    "acn_num_ACN": 1202315,
+    "prediction": "Human Factors",
+    "rationale": "The pilot forgot to turn on the transponder within the Phoenix Class B 30-mile radius."
+  },
+  {
+    "acn_num_ACN": 1204727,
+    "prediction": "Human Factors",
+    "rationale": "The controller overrode the correct automated handoff without checking the revised sector map."
+  },
+  {
+    "acn_num_ACN": 1204994,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. The instructor's oxygen-mask microphone failed to transmit the descent call, and the pilots began the maneuver without confirming clearance."
+  },
+  {
+    "acn_num_ACN": 1210446,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The controller issued a close-in visual vector near heavy traffic, and the crew accepted it and overshot the centerline while looking for traffic."
+  },
+  {
+    "acn_num_ACN": 1224347,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The feeder controller vectored the aircraft into another sector without a point-out after a metering speed reduction left it high."
+  },
+  {
+    "acn_num_ACN": 1224636,
+    "prediction": "Human Factors",
+    "rationale": "The controller issued and repeated hold-short and exit instructions during the crew's high-speed rollout."
+  },
+  {
+    "acn_num_ACN": 1225704,
+    "prediction": "Other",
+    "rationale": "The new airport LED runway lights appeared to flash or nearly disappear at certain propeller speeds."
+  },
+  {
+    "acn_num_ACN": 1228666,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. The landing gear indication system gave conflicting down-and-locked and in-transit indications. Runway contamination was suspected."
+  },
+  {
+    "acn_num_ACN": 1232193,
+    "prediction": "Aircraft",
+    "rationale": "An apparent landing gear switch fault disrupted onboard navigation and electrical power during approach and go-around."
+  },
+  {
+    "acn_num_ACN": 1233727,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The pilot may have selected gear down only after touchdown. The absent warning and uncertainty about lever timing leave a mechanical cause open."
+  },
+  {
+    "acn_num_ACN": 1244859,
+    "prediction": "Human Factors",
+    "rationale": "The crew descended toward the final approach fix altitude while still on a wide downwind and triggered a terrain alert."
+  },
+  {
+    "acn_num_ACN": 1252301,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. A departure controller removed a speed restriction without coordinating the change with the receiving sector, allowing one aircraft to overtake the other."
+  },
+  {
+    "acn_num_ACN": 1252397,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. Unreliable first officer airspeed and engine-control anomalies developed at takeoff. The report mentions an earlier bird strike without confirming a causal link."
+  },
+  {
+    "acn_num_ACN": 1252655,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The controller gave a conditional line-up clearance tied to arriving traffic. The report does not establish a standing local policy."
+  }
+]

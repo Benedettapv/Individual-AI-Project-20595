@@ -1,0 +1,424 @@
+{
+  "script": "src/04_evaluate.py",
+  "run_utc": "2026-11-22T17:08:59.379897+00:00",
+  "random_state": 2910,
+  "class_order": [
+    "Human Factors",
+    "Aircraft",
+    "Weather",
+    "Procedure",
+    "Other"
+  ],
+  "mapping": {
+    "Human Factors": "Human Factors",
+    "Aircraft": "Aircraft",
+    "Incorrect / Not Installed / Unavailable Part": "Aircraft",
+    "Software and Automation": "Aircraft",
+    "Weather": "Weather",
+    "Procedure": "Procedure",
+    "Chart Or Publication": "Procedure",
+    "Company Policy": "Procedure",
+    "MEL": "Procedure",
+    "Manuals": "Procedure",
+    "Environment - Non Weather Related": "Other",
+    "Airport": "Other",
+    "Airspace Structure": "Other",
+    "ATC Equipment / Nav Facility / Buildings": "Other",
+    "Equipment / Tooling": "Other",
+    "Staffing": "Other",
+    "Ambiguous": "Other"
+  },
+  "unmapped_raw_labels": {},
+  "raw_label_counts": {
+    "Human Factors": 70,
+    "Aircraft": 48,
+    "Weather": 12,
+    "Environment - Non Weather Related": 5,
+    "Procedure": 22,
+    "Ambiguous": 18,
+    "Company Policy": 8,
+    "Equipment / Tooling": 2,
+    "ATC Equipment / Nav Facility / Buildings": 3,
+    "Airport": 3,
+    "Chart Or Publication": 2,
+    "Airspace Structure": 2,
+    "Staffing": 1,
+    "MEL": 2
+  },
+  "merge_counts": {
+    "predictions": 200,
+    "ground_truth": 200,
+    "inputs": 200,
+    "after_target_merge": 200,
+    "after_input_merge": 200,
+    "excluded_missing_targets": 2,
+    "scored_rows": 198,
+    "unmatched": 0
+  },
+  "exclusions": {
+    "count": 2,
+    "ids": [
+      1202315,
+      1233727
+    ],
+    "reason": "Missing expert primary-problem labels",
+    "authorized_by": "User explicitly approved scoring the remaining 198 reports",
+    "predictions_unchanged": true,
+    "log": "results/evaluation_exclusions.csv"
+  },
+  "overall": {
+    "n": 198,
+    "correct": 141,
+    "errors": 57,
+    "accuracy": 0.7121212121212122,
+    "error_rate": 0.2878787878787879,
+    "macro_f1": 0.65694157420769,
+    "weighted_f1": 0.6953055164213101
+  },
+  "per_class": {
+    "Human Factors": {
+      "precision": 0.6666666666666666,
+      "recall": 0.8857142857142857,
+      "f1": 0.7607361963190185,
+      "support": 70,
+      "predicted_count": 93,
+      "true_positives": 62,
+      "false_positives": 31,
+      "false_negatives": 8,
+      "errors_by_true_class": 8
+    },
+    "Aircraft": {
+      "precision": 0.7962962962962963,
+      "recall": 0.8958333333333334,
+      "f1": 0.8431372549019608,
+      "support": 48,
+      "predicted_count": 54,
+      "true_positives": 43,
+      "false_positives": 11,
+      "false_negatives": 5,
+      "errors_by_true_class": 5
+    },
+    "Weather": {
+      "precision": 0.75,
+      "recall": 0.5,
+      "f1": 0.6,
+      "support": 12,
+      "predicted_count": 8,
+      "true_positives": 6,
+      "false_positives": 2,
+      "false_negatives": 6,
+      "errors_by_true_class": 6
+    },
+    "Procedure": {
+      "precision": 0.7777777777777778,
+      "recall": 0.4117647058823529,
+      "f1": 0.5384615384615384,
+      "support": 34,
+      "predicted_count": 18,
+      "true_positives": 14,
+      "false_positives": 4,
+      "false_negatives": 20,
+      "errors_by_true_class": 20
+    },
+    "Other": {
+      "precision": 0.64,
+      "recall": 0.47058823529411764,
+      "f1": 0.5423728813559322,
+      "support": 34,
+      "predicted_count": 25,
+      "true_positives": 16,
+      "false_positives": 9,
+      "false_negatives": 18,
+      "errors_by_true_class": 18
+    }
+  },
+  "majority_class_baseline": {
+    "label": "Human Factors",
+    "correct": 70,
+    "n": 198,
+    "accuracy": 0.35353535353535354,
+    "definition": "Always predict the most frequent mapped expert label in this test sample; descriptive benchmark, not trained on a separate set"
+  },
+  "ambiguity_groups": {
+    "AMBIGUOUS": {
+      "n": 113,
+      "correct": 71,
+      "errors": 42,
+      "accuracy": 0.6283185840707964,
+      "error_rate": 0.37168141592920356
+    },
+    "non-AMBIGUOUS": {
+      "n": 85,
+      "correct": 70,
+      "errors": 15,
+      "accuracy": 0.8235294117647058,
+      "error_rate": 0.17647058823529413
+    }
+  },
+  "by_flight_phase": {
+    "Climb": {
+      "n": 19,
+      "correct": 14,
+      "errors": 5,
+      "accuracy": 0.7368421052631579,
+      "error_rate": 0.2631578947368421
+    },
+    "Climb; Cruise; Descent": {
+      "n": 1,
+      "correct": 1,
+      "errors": 0,
+      "accuracy": 1.0,
+      "error_rate": 0.0
+    },
+    "Climb; Initial Climb": {
+      "n": 2,
+      "correct": 1,
+      "errors": 1,
+      "accuracy": 0.5,
+      "error_rate": 0.5
+    },
+    "Cruise": {
+      "n": 19,
+      "correct": 14,
+      "errors": 5,
+      "accuracy": 0.7368421052631579,
+      "error_rate": 0.2631578947368421
+    },
+    "Cruise; Climb": {
+      "n": 1,
+      "correct": 1,
+      "errors": 0,
+      "accuracy": 1.0,
+      "error_rate": 0.0
+    },
+    "Cruise; Descent; Landing": {
+      "n": 1,
+      "correct": 1,
+      "errors": 0,
+      "accuracy": 1.0,
+      "error_rate": 0.0
+    },
+    "Descent": {
+      "n": 19,
+      "correct": 13,
+      "errors": 6,
+      "accuracy": 0.6842105263157895,
+      "error_rate": 0.3157894736842105
+    },
+    "Final Approach": {
+      "n": 17,
+      "correct": 12,
+      "errors": 5,
+      "accuracy": 0.7058823529411765,
+      "error_rate": 0.29411764705882354
+    },
+    "Final Approach; Landing": {
+      "n": 1,
+      "correct": 0,
+      "errors": 1,
+      "accuracy": 0.0,
+      "error_rate": 1.0
+    },
+    "Initial Approach": {
+      "n": 21,
+      "correct": 15,
+      "errors": 6,
+      "accuracy": 0.7142857142857143,
+      "error_rate": 0.2857142857142857
+    },
+    "Initial Climb": {
+      "n": 10,
+      "correct": 9,
+      "errors": 1,
+      "accuracy": 0.9,
+      "error_rate": 0.1
+    },
+    "Initial Climb; Climb": {
+      "n": 2,
+      "correct": 2,
+      "errors": 0,
+      "accuracy": 1.0,
+      "error_rate": 0.0
+    },
+    "Landing": {
+      "n": 18,
+      "correct": 14,
+      "errors": 4,
+      "accuracy": 0.7777777777777778,
+      "error_rate": 0.2222222222222222
+    },
+    "Missing": {
+      "n": 9,
+      "correct": 6,
+      "errors": 3,
+      "accuracy": 0.6666666666666666,
+      "error_rate": 0.3333333333333333
+    },
+    "Other all": {
+      "n": 1,
+      "correct": 1,
+      "errors": 0,
+      "accuracy": 1.0,
+      "error_rate": 0.0
+    },
+    "Parked": {
+      "n": 25,
+      "correct": 15,
+      "errors": 10,
+      "accuracy": 0.6,
+      "error_rate": 0.4
+    },
+    "Takeoff / Launch": {
+      "n": 11,
+      "correct": 8,
+      "errors": 3,
+      "accuracy": 0.7272727272727273,
+      "error_rate": 0.2727272727272727
+    },
+    "Taxi": {
+      "n": 21,
+      "correct": 14,
+      "errors": 7,
+      "accuracy": 0.6666666666666666,
+      "error_rate": 0.3333333333333333
+    }
+  },
+  "by_flight_conditions": {
+    "IMC": {
+      "n": 10,
+      "correct": 9,
+      "errors": 1,
+      "accuracy": 0.9,
+      "error_rate": 0.1
+    },
+    "Marginal": {
+      "n": 4,
+      "correct": 3,
+      "errors": 1,
+      "accuracy": 0.75,
+      "error_rate": 0.25
+    },
+    "Missing": {
+      "n": 83,
+      "correct": 57,
+      "errors": 26,
+      "accuracy": 0.6867469879518072,
+      "error_rate": 0.3132530120481928
+    },
+    "Mixed": {
+      "n": 4,
+      "correct": 4,
+      "errors": 0,
+      "accuracy": 1.0,
+      "error_rate": 0.0
+    },
+    "VMC": {
+      "n": 97,
+      "correct": 68,
+      "errors": 29,
+      "accuracy": 0.7010309278350515,
+      "error_rate": 0.29896907216494845
+    }
+  },
+  "confusion_matrix": {
+    "rows": "true_problem",
+    "columns": "predicted_problem",
+    "labels": [
+      "Human Factors",
+      "Aircraft",
+      "Weather",
+      "Procedure",
+      "Other"
+    ],
+    "counts": [
+      [
+        62,
+        4,
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        43,
+        1,
+        1,
+        1
+      ],
+      [
+        3,
+        0,
+        6,
+        1,
+        2
+      ],
+      [
+        13,
+        3,
+        0,
+        14,
+        4
+      ],
+      [
+        13,
+        4,
+        0,
+        1,
+        16
+      ]
+    ]
+  },
+  "conventions": {
+    "undefined_class_metrics": 0,
+    "empty_group_accuracy": null,
+    "macro_f1": "Unweighted mean across all five fixed classes",
+    "weighted_f1": "Class F1 weighted by mapped true-label support",
+    "grouping": "Exact original strings; blanks grouped as Missing; multi-phase strings not exploded",
+    "ambiguous": "Literal uppercase standalone AMBIGUOUS in rationale; independent of raw expert Ambiguous label",
+    "unknown_labels": "Print and record unexpected nonempty labels, mapping them to Other; exclude only the two specifically authorized missing-label reports",
+    "rounding": "JSON retains full floating-point precision; text uses two decimal percentage points",
+    "inference": "Descriptive agreement with expert labels, not causal inference or a claim of ground-truth infallibility"
+  },
+  "source_sha256": {
+    "predictions_200": "09ba91427f6e6fca5f77fb25852b84e3161a7b129d18e965ac9b782fd15fe7ff",
+    "ground_truth_200": "c0b0a9468567e818ed410dcc943be22acaedf1e49b3e913fa5608c718f786fe8",
+    "test_200_input": "a05873c752fa5082f1d2f3f7597619ece4eb42f682a013b0c0056860657326b1"
+  },
+  "verification": {
+    "prediction_lock_hash_matches": true,
+    "one_to_one_merges": true,
+    "same_identifier_sets": true,
+    "crosstab_matches_confusion_counts": true,
+    "direct_correct_count_matches": true,
+    "class_and_subgroup_totals_reconcile": true,
+    "error_workbook_round_trip_equal": true,
+    "source_hashes_unchanged": true,
+    "metric_self_tests_passed": true,
+    "limitation": "Internal arithmetic cross-checks do not replace the human independent recomputation specified in plan.md"
+  },
+  "software_versions": {
+    "python": "3.12.14",
+    "pandas": "3.0.1",
+    "numpy": "2.3.5",
+    "openpyxl": "3.1.5",
+    "Pillow": "13.0.0"
+  },
+  "metric_implementation": "Direct standard confusion-count formulas with pandas crosstab cross-check; no scikit-learn dependency",
+  "model_calls": 0,
+  "classification_provenance": {
+    "requested_model": "gpt-6.1-sol",
+    "actual_model": "Current Codex session; runtime model identifier not exposed to agent",
+    "model_verification": "Project-declared model cannot be independently verified; not an API model assertion",
+    "classification_method": "Direct semantic classification by the current agent, in eight sequential batches",
+    "random_state": 2910,
+    "model_seed_temperature": "Not exposed or configurable in current session; no claim of bitwise model determinism",
+    "prompt": "instructions.txt plus the corresponding complete batch_XX_input.json; conversation contains user instructions",
+    "outputs": "batch_XX_output.json",
+    "input_sha256": "a05873c752fa5082f1d2f3f7597619ece4eb42f682a013b0c0056860657326b1",
+    "software_versions": {
+      "python": "3.12.14",
+      "pandas": "3.0.1",
+      "openpyxl": "3.1.5"
+    }
+  }
+}

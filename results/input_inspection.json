@@ -1,0 +1,34 @@
+{
+  "script": "src/02_inspect_inputs.py",
+  "rows": 200,
+  "columns": [
+    "acn_num_ACN",
+    "Aircraft 1.9_Flight Phase",
+    "Environment_Flight Conditions",
+    "Report 1.2_Synopsis",
+    "Report 1_Narrative"
+  ],
+  "dtypes": {
+    "acn_num_ACN": "int64",
+    "Aircraft 1.9_Flight Phase": "str",
+    "Environment_Flight Conditions": "str",
+    "Report 1.2_Synopsis": "str",
+    "Report 1_Narrative": "str"
+  },
+  "missing_or_blank": {
+    "acn_num_ACN": 0,
+    "Aircraft 1.9_Flight Phase": 9,
+    "Environment_Flight Conditions": 83,
+    "Report 1.2_Synopsis": 0,
+    "Report 1_Narrative": 0
+  },
+  "max_characters": {
+    "Aircraft 1.9_Flight Phase": 24,
+    "Environment_Flight Conditions": 8,
+    "Report 1.2_Synopsis": 501,
+    "Report 1_Narrative": 8755
+  },
+  "unique_ids": 200,
+  "example_overlap": 0,
+  "input_sha256": "a05873c752fa5082f1d2f3f7597619ece4eb42f682a013b0c0056860657326b1"
+}

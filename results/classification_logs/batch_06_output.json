@@ -1,0 +1,130 @@
+{
+  "batch": 6,
+  "records": [
+    {
+      "acn_num_ACN": 1660385,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew confused the similar-sounding GOATZ and COAZT clearance fixes and planned descent for the wrong restriction; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1668193,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew authorized chock removal with an engine running without ensuring the aircraft remained secured; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1668565,
+      "predicted_problem": "Aircraft",
+      "rationale": "A flap alignment fault locked the flaps and required an abnormal landing; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1675029,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew loaded hazardous-material packages without identifying them or obtaining the required documentation."
+    },
+    {
+      "acn_num_ACN": 1675479,
+      "predicted_problem": "Human Factors",
+      "rationale": "The tug driver moved the aircraft after losing sight of a wing walker and collided with another aircraft."
+    },
+    {
+      "acn_num_ACN": 1676829,
+      "predicted_problem": "Weather",
+      "rationale": "A strong crosswind overcame directional control of the light aircraft with an aft center of gravity; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1677269,
+      "predicted_problem": "Other",
+      "rationale": "Wake turbulence from the preceding B737 caused an uncommanded roll despite substantial spacing."
+    },
+    {
+      "acn_num_ACN": 1683942,
+      "predicted_problem": "Aircraft",
+      "rationale": "Apparent onboard chemical or electrical fumes caused cabin-crew symptoms and aircraft removal from service; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1684547,
+      "predicted_problem": "Aircraft",
+      "rationale": "Left-side brake assemblies failed or seized during acceleration and forced a high-speed rejected takeoff."
+    },
+    {
+      "acn_num_ACN": 1703497,
+      "predicted_problem": "Human Factors",
+      "rationale": "Late approach vectors, speed changes, and descent clearance left the crew high, with a suspected blocked transmission; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1712767,
+      "predicted_problem": "Human Factors",
+      "rationale": "The instructor looked away for traffic while the aircraft descended below the intended approach altitude."
+    },
+    {
+      "acn_num_ACN": 1717920,
+      "predicted_problem": "Human Factors",
+      "rationale": "The pilot failed to set the heading indicator before takeoff and consequently flew incorrect headings."
+    },
+    {
+      "acn_num_ACN": 1725079,
+      "predicted_problem": "Human Factors",
+      "rationale": "The captain lost altitude awareness while visually hand-flying a night approach over dark water; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1725907,
+      "predicted_problem": "Human Factors",
+      "rationale": "Approach control failed to provide timely traffic coordination and advisories before a head-on encounter; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1731838,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew treated a PDC as departure authorization and failed to obtain release from the controlling facility; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1737521,
+      "predicted_problem": "Human Factors",
+      "rationale": "The solo student failed to maintain directional control during landing rollout."
+    },
+    {
+      "acn_num_ACN": 1738146,
+      "predicted_problem": "Procedure",
+      "rationale": "Company sanitation and pier-consolidation practices provided inadequate protection against infection; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1738676,
+      "predicted_problem": "Other",
+      "rationale": "Safety masks, respirators, and cleaning supplies were unavailable after station stock was redistributed."
+    },
+    {
+      "acn_num_ACN": 1740130,
+      "predicted_problem": "Weather",
+      "rationale": "Moderate-to-severe turbulence near thunderstorm tops caused an altitude excursion."
+    },
+    {
+      "acn_num_ACN": 1740692,
+      "predicted_problem": "Human Factors",
+      "rationale": "Ramp staff finalized loading information without verifying whether the reported aircraft parts were aboard."
+    },
+    {
+      "acn_num_ACN": 1741925,
+      "predicted_problem": "Other",
+      "rationale": "External GPS jamming caused navigation and ATC-system fault indications."
+    },
+    {
+      "acn_num_ACN": 1742870,
+      "predicted_problem": "Procedure",
+      "rationale": "The cockpit disinfection method wetted headset microphones and temporarily disabled them; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1750032,
+      "predicted_problem": "Human Factors",
+      "rationale": "The pilot relied on a visual descent picture without cross-checking charted terrain-clearance altitudes."
+    },
+    {
+      "acn_num_ACN": 1750214,
+      "predicted_problem": "Procedure",
+      "rationale": "Unclear parts-catalog information and hidden supplemental instructions obscured ELAC software compatibility requirements; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1754416,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew entered the runway without resolving an unclear CTAF call about opposite-direction departing traffic; AMBIGUOUS."
+    }
+  ]
+}

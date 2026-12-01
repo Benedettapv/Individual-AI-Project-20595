@@ -1,0 +1,127 @@
+[
+  {
+    "acn_num_ACN": 1660385,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. Two nearby fixes on the same arrival, GOATZ and COAZT, had similar spoken names, and the clearance and readback did not resolve which fix applied."
+  },
+  {
+    "acn_num_ACN": 1668193,
+    "prediction": "Human Factors",
+    "rationale": "The second in command authorized removal of a main wheel chock while one engine was running and ground power remained connected. The aircraft rolled and damaged the power connection."
+  },
+  {
+    "acn_num_ACN": 1668565,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. A flap alignment fault locked the flaps on approach. The crew's configuration and checklist handling complicated the response."
+  },
+  {
+    "acn_num_ACN": 1675029,
+    "prediction": "Human Factors",
+    "rationale": "The baggage-loading crew member did not identify two hazardous materials packages or provide the required documentation before departure."
+  },
+  {
+    "acn_num_ACN": 1675479,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The tug driver began moving the aircraft again without regaining sight of a wing walker, and the aircraft struck another aircraft during the revised push."
+  },
+  {
+    "acn_num_ACN": 1676829,
+    "prediction": "Weather",
+    "rationale": "AMBIGUOUS. A strong crosswind weathervaned the aircraft during takeoff, with a light load and aft center of gravity reducing effective nosewheel steering."
+  },
+  {
+    "acn_num_ACN": 1677269,
+    "prediction": "Other",
+    "rationale": "Wake from a preceding B737 caused an uncommanded roll in the E175 about 11 miles behind it."
+  },
+  {
+    "acn_num_ACN": 1683942,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. Recurrent chemical or electrical-smelling fumes in the aft cabin caused symptoms and led maintenance to remove the aircraft from service. The source was unconfirmed."
+  },
+  {
+    "acn_num_ACN": 1684547,
+    "prediction": "Aircraft",
+    "rationale": "The left brake assemblies failed or seized, causing repeated yaw on the takeoff roll and preventing taxi after the reject."
+  },
+  {
+    "acn_num_ACN": 1703497,
+    "prediction": "Other",
+    "rationale": "AMBIGUOUS. Frequency congestion blocked or delayed heading and descent communications, and ATC issued late approach instructions that left the crew high with a tailwind."
+  },
+  {
+    "acn_num_ACN": 1712767,
+    "prediction": "Human Factors",
+    "rationale": "The instructor was looking for traffic when the aircraft descended low during the approach, delaying intervention until ATC alerted the crew."
+  },
+  {
+    "acn_num_ACN": 1717920,
+    "prediction": "Human Factors",
+    "rationale": "The pilot did not set and cross-check the heading indicator before takeoff and consequently flew headings other than those assigned."
+  },
+  {
+    "acn_num_ACN": 1725079,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The captain relied on outside references and lost awareness of altitude and position during a night visual descent. Limited visual cues and possible fatigue contributed."
+  },
+  {
+    "acn_num_ACN": 1725907,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The approach controller handed off the arrival without warning of opposite-direction traffic at the same altitude. Frequency workload delayed contact."
+  },
+  {
+    "acn_num_ACN": 1731838,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The crew treated an unexpected electronic clearance from a closed tower as authority to depart IFR and did not verify release with the overlying TRACON."
+  },
+  {
+    "acn_num_ACN": 1737521,
+    "prediction": "Human Factors",
+    "rationale": "The solo student lost directional control during landing rollout and veered into a runway light in winds within the student endorsement limits."
+  },
+  {
+    "acn_num_ACN": 1738146,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. The company's reported sanitation arrangements left ramp staff with very limited cleaning supplies and contemplated consolidating work areas."
+  },
+  {
+    "acn_num_ACN": 1738676,
+    "prediction": "Other",
+    "rationale": "The station had no masks, respirators or cleaning products available after its stock was sent elsewhere."
+  },
+  {
+    "acn_num_ACN": 1740130,
+    "prediction": "Weather",
+    "rationale": "Moderate to near-severe atmospheric turbulence near a frontal system and thunderstorms caused the cruise altitude excursion."
+  },
+  {
+    "acn_num_ACN": 1740692,
+    "prediction": "Human Factors",
+    "rationale": "Ramp staff finalized the load information before verifying whether the aircraft-on-ground parts had been loaded."
+  },
+  {
+    "acn_num_ACN": 1741925,
+    "prediction": "Other",
+    "rationale": "ATC confirmed external GPS jamming during the period when the GPS and ATC system alerts appeared."
+  },
+  {
+    "acn_num_ACN": 1742870,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. The routine headset wipe-down apparently allowed liquid into boom microphones on successive legs, causing temporary loss of transmit audio."
+  },
+  {
+    "acn_num_ACN": 1750032,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The pilot relied on the visual descent picture without checking charted crossing altitudes, bringing the aircraft close to rising terrain."
+  },
+  {
+    "acn_num_ACN": 1750214,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. The parts catalog did not clearly present the ELAC software compatibility requirement, and the replacement procedure did not surface the supplemental check."
+  },
+  {
+    "acn_num_ACN": 1754416,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The crew entered the runway without resolving an unclear opposite-direction traffic call. Tower closure and runway slope limited other ways to detect the conflict."
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "batch": 3,
+  "records": [
+    {
+      "acn_num_ACN": 1261563,
+      "predicted_problem": "Human Factors",
+      "rationale": "A catering-truck driver entered the taxiway in front of the taxiing aircraft."
+    },
+    {
+      "acn_num_ACN": 1266489,
+      "predicted_problem": "Procedure",
+      "rationale": "The company's pairing design required daytime sleep and overnight duty that created predictable fatigue risk."
+    },
+    {
+      "acn_num_ACN": 1267305,
+      "predicted_problem": "Weather",
+      "rationale": "Unexpected severe turbulence in a cloud layer threw occupants against the cabin ceiling; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1270496,
+      "predicted_problem": "Other",
+      "rationale": "Matches ignited inside a passenger's checked bag before it entered the cargo compartment."
+    },
+    {
+      "acn_num_ACN": 1276539,
+      "predicted_problem": "Other",
+      "rationale": "The ground automation directed a handoff using a future altitude rather than the aircraft's current sector; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1280354,
+      "predicted_problem": "Human Factors",
+      "rationale": "The pilot looked away while entering the runway and drifted into a taxi light; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1282060,
+      "predicted_problem": "Human Factors",
+      "rationale": "The VFR pilot climbed into Class A airspace before obtaining an IFR clearance."
+    },
+    {
+      "acn_num_ACN": 1282589,
+      "predicted_problem": "Procedure",
+      "rationale": "The reserve scheduling system failed to provide sufficient flying for a newly qualified captain to maintain proficiency."
+    },
+    {
+      "acn_num_ACN": 1282914,
+      "predicted_problem": "Procedure",
+      "rationale": "An apparently outdated VOR-outage NOTAM prompted routing that conflicted with ATC's expectations; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1282959,
+      "predicted_problem": "Other",
+      "rationale": "An incorrect ground-issued predeparture clearance specified a different SID from the one ATC expected; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1284266,
+      "predicted_problem": "Human Factors",
+      "rationale": "The captain brought a cat into the cockpit against policy and the first officer's safety objections."
+    },
+    {
+      "acn_num_ACN": 1285199,
+      "predicted_problem": "Human Factors",
+      "rationale": "ATC delayed the requested turn and vectored the aircraft into a previously reported severe thunderstorm; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1288316,
+      "predicted_problem": "Procedure",
+      "rationale": "Missing standardized coordination of RNAV-to-heading transitions left departure control unaware of conflicting flight paths; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1289858,
+      "predicted_problem": "Aircraft",
+      "rationale": "An engine shuddered and stopped running in cruise."
+    },
+    {
+      "acn_num_ACN": 1290283,
+      "predicted_problem": "Human Factors",
+      "rationale": "Approach controllers failed to answer or provide a final vector while occupied with a briefing; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1293295,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew selected flaps eight instead of twenty and missed the error during multiple checks."
+    },
+    {
+      "acn_num_ACN": 1296985,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew continued an unstable tailwind approach under fuel pressure instead of going around; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1299093,
+      "predicted_problem": "Human Factors",
+      "rationale": "A technician left maintenance paperwork inside the aircraft where it subsequently interfered with rudder cables."
+    },
+    {
+      "acn_num_ACN": 1303695,
+      "predicted_problem": "Aircraft",
+      "rationale": "An apparent APU defect introduced smoke into the cabin and required evacuation at the gate; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1307130,
+      "predicted_problem": "Procedure",
+      "rationale": "Simultaneous departures mixing runway-heading and wind-corrected RNAV tracks allowed crosswind-driven convergence; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1308918,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew accepted demanding approach vectors and inadvertently selected an altitude below the intended intercept altitude; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1311967,
+      "predicted_problem": "Aircraft",
+      "rationale": "Inoperative flight-management and automatic pressurization systems made the aircraft unsuitable for the planned operation."
+    },
+    {
+      "acn_num_ACN": 1312210,
+      "predicted_problem": "Human Factors",
+      "rationale": "Controllers failed to ensure timely frequency transfer and separation of departures on converging routes; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1313391,
+      "predicted_problem": "Human Factors",
+      "rationale": "The ground controller cleared the aircraft across a runway occupied by landing traffic."
+    },
+    {
+      "acn_num_ACN": 1317399,
+      "predicted_problem": "Other",
+      "rationale": "An uncoordinated nearby aircraft climbed into close proximity and triggered a collision-avoidance maneuver; AMBIGUOUS."
+    }
+  ]
+}

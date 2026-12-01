@@ -1,0 +1,8 @@
+{
+  "workbook": "data/derived/predictions_200.xlsx",
+  "sheet": "Predictions",
+  "preview_range": "A1:C13",
+  "readable_headers_labels_and_rationales": true,
+  "workbook_modified_by_renderer": false,
+  "renderer_note": "Preview and inspection saved successfully; renderer process returned status 1 after completion, with a WASM MIME fallback warning."
+}

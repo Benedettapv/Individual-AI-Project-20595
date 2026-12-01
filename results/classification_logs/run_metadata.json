@@ -1,0 +1,16 @@
+{
+  "requested_model": "gpt-6.1-sol",
+  "actual_model": "Current Codex session; runtime model identifier not exposed to agent",
+  "model_verification": "Project-declared model cannot be independently verified; not an API model assertion",
+  "classification_method": "Direct semantic classification by the current agent, in eight sequential batches",
+  "random_state": 2910,
+  "model_seed_temperature": "Not exposed or configurable in current session; no claim of bitwise model determinism",
+  "prompt": "instructions.txt plus the corresponding complete batch_XX_input.json; conversation contains user instructions",
+  "outputs": "batch_XX_output.json",
+  "input_sha256": "a05873c752fa5082f1d2f3f7597619ece4eb42f682a013b0c0056860657326b1",
+  "software_versions": {
+    "python": "3.12.14",
+    "pandas": "3.0.1",
+    "openpyxl": "3.1.5"
+  }
+}

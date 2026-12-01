@@ -1,0 +1,130 @@
+{
+  "batch": 8,
+  "records": [
+    {
+      "acn_num_ACN": 1818026,
+      "predicted_problem": "Human Factors",
+      "rationale": "The pilot descended without clearance below the safe vectoring altitude; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1820651,
+      "predicted_problem": "Human Factors",
+      "rationale": "Pilots failed to establish shared traffic awareness and separation in the pattern amid unclear position reports; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1821822,
+      "predicted_problem": "Procedure",
+      "rationale": "The published engine-failure procedure did not clearly address failures during the cleared departure turn."
+    },
+    {
+      "acn_num_ACN": 1822426,
+      "predicted_problem": "Aircraft",
+      "rationale": "A significant engine-coolant leak shortly after takeoff required an immediate landing."
+    },
+    {
+      "acn_num_ACN": 1822878,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew missed a hold-short instruction during landing rollout and taxied onto a conflicting taxiway; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1825635,
+      "predicted_problem": "Procedure",
+      "rationale": "Incompatible arrival-flow arrangements and inadequate overload planning saturated adjacent sectors; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1828976,
+      "predicted_problem": "Human Factors",
+      "rationale": "The pilot entered the runway without monitoring or announcing on CTAF after receiving IFR release."
+    },
+    {
+      "acn_num_ACN": 1829864,
+      "predicted_problem": "Human Factors",
+      "rationale": "Uncoordinated opposite-direction traffic and the crew's continued climb during avoidance led to a near collision and airspace incursion; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1835663,
+      "predicted_problem": "Aircraft",
+      "rationale": "Recurrent chemical odors appeared in the aircraft cabin during approach, although their source was unidentified; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1839174,
+      "predicted_problem": "Other",
+      "rationale": "Ground radar, communications, and flight-processing sites failed without adequate backup coverage."
+    },
+    {
+      "acn_num_ACN": 1840527,
+      "predicted_problem": "Aircraft",
+      "rationale": "A bleed-duct warning and automatic bleed-valve closures caused high-altitude depressurization; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1845624,
+      "predicted_problem": "Human Factors",
+      "rationale": "The distracted crew pushed back before receiving the required final dangerous-goods summary; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1852954,
+      "predicted_problem": "Human Factors",
+      "rationale": "Undisciplined nonemergency transmissions on guard interfered with operational ATC communications."
+    },
+    {
+      "acn_num_ACN": 1853099,
+      "predicted_problem": "Human Factors",
+      "rationale": "The pilots failed to detect and coordinate opposite-direction landings on the same runway; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1858730,
+      "predicted_problem": "Aircraft",
+      "rationale": "Gear, hydraulic, stabilizer, and radio malfunctions after takeoff forced an air return; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1861622,
+      "predicted_problem": "Human Factors",
+      "rationale": "The pilot lost runway orientation and ATC's subsequent pattern instructions conflicted with nearby traffic without a timely advisory; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1865349,
+      "predicted_problem": "Procedure",
+      "rationale": "Unclear guidance on normal LEAP fan-blade wear left the inspector unable to distinguish acceptable appearance from damage; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1867056,
+      "predicted_problem": "Aircraft",
+      "rationale": "A hydraulic leak depleted the green system and required gravity gear extension."
+    },
+    {
+      "acn_num_ACN": 1868240,
+      "predicted_problem": "Procedure",
+      "rationale": "Poorly planned facility-cleaning and airspace-transfer arrangements created unsafe workload and coordination gaps; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1868779,
+      "predicted_problem": "Aircraft",
+      "rationale": "A hung engine start progressed to a hot start and engine fire during the restart attempt."
+    },
+    {
+      "acn_num_ACN": 1869877,
+      "predicted_problem": "Human Factors",
+      "rationale": "The dispatcher reported possible planning and filing confusion during the 5G transition, with insufficient detail to isolate another cause; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1871935,
+      "predicted_problem": "Weather",
+      "rationale": "Snow and ice caused loss of taxi traction before a subsequent engine flameout; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1872089,
+      "predicted_problem": "Aircraft",
+      "rationale": "The radio altimeter briefly displayed a false low altitude, while interference was only suspected; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1873313,
+      "predicted_problem": "Aircraft",
+      "rationale": "A failed fuel-control unit caused uncommanded left-engine fan-speed increase."
+    },
+    {
+      "acn_num_ACN": 1875049,
+      "predicted_problem": "Other",
+      "rationale": "An off-center plowed runway left a snow berm in the landing path and caused a ground excursion; AMBIGUOUS."
+    }
+  ]
+}

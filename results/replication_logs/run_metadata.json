@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-01",
+  "timezone": "Europe/Rome",
+  "recorded_at_utc": "2026-12-01T10:00:30.444675+00:00",
+  "agent": "OpenAI Codex",
+  "model_identifier": null,
+  "runtime_verified_model_identifier": null,
+  "runtime_reported_model_family": "GPT-6",
+  "codebook_declared_model_identifier": "gpt-6.1-sol",
+  "codebook_declared_date": "2026-11-12",
+  "model_verification_note": "The execution context identified the GPT-6 family. The exact deployed identifier was not exposed.",
+  "classification_prompt": "classification_prompt.json",
+  "classification_prompt_sha256": "0c8dce2c16908f36047b664f052e8feb263ec7f4f304f02b299ab7a0ce2b0b6b",
+  "source_workbook": "data/derived/test_200_input.xlsx",
+  "source_workbook_sha256": "a05873c752fa5082f1d2f3f7597619ece4eb42f682a013b0c0056860657326b1",
+  "output_workbook": "data/derived/predictions_200_replication.xlsx",
+  "output_workbook_sha256": "44f359de846e3931c26c8a080baca47479f3d515ccc410ba7d1838f2f53db0a4",
+  "sort_key": "acn_num_ACN",
+  "sort_order": "ascending",
+  "rows": 200,
+  "batch_count": 8,
+  "batch_size": 25,
+  "first_acn": 994070,
+  "last_acn": 1875049,
+  "label_counts": {
+    "Aircraft": 55,
+    "Human Factors": 91,
+    "Other": 24,
+    "Procedure": 21,
+    "Weather": 9
+  },
+  "ambiguous_rows": 127,
+  "random_seed": null,
+  "randomization_used": false,
+  "evaluation_performed": false,
+  "validation": {
+    "source_acns_match": true,
+    "unique_sorted_acns": true,
+    "allowed_labels_only": true,
+    "nonempty_rationales": true,
+    "worksheet_matches_batch_outputs": true
+  }
+}

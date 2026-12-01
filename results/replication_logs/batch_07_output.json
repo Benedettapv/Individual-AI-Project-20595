@@ -1,0 +1,127 @@
+[
+  {
+    "acn_num_ACN": 1754688,
+    "prediction": "Aircraft",
+    "rationale": "A hot oxygen-mask microphone transmitted unexpectedly through COM 1 and interfered with communications. Unplugging the mask microphones restored normal operation."
+  },
+  {
+    "acn_num_ACN": 1756481,
+    "prediction": "Human Factors",
+    "rationale": "The pilot assumed the sporting restriction was inactive and planned the route with temporary flight restrictions hidden in the app."
+  },
+  {
+    "acn_num_ACN": 1760142,
+    "prediction": "Aircraft",
+    "rationale": "A thump and vibration from the left engine led to its precautionary shutdown on approach."
+  },
+  {
+    "acn_num_ACN": 1763455,
+    "prediction": "Aircraft",
+    "rationale": "The nosewheel steering did not respond to right inputs after touchdown, and the aircraft continued left off the runway."
+  },
+  {
+    "acn_num_ACN": 1764225,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The controller missed the convergence between a climbing departure and the photo-mission aircraft during a sector combination."
+  },
+  {
+    "acn_num_ACN": 1764638,
+    "prediction": "Other",
+    "rationale": "AMBIGUOUS. The controller observed an unidentified airborne object that might have been a drone. The object's identity was unconfirmed."
+  },
+  {
+    "acn_num_ACN": 1765465,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The first officer retracted the flaps before clean speed, possibly mistaking the autopilot callout for a flap command."
+  },
+  {
+    "acn_num_ACN": 1765666,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The pilots entered an intercept course instead of retaining direct-to-fix navigation and verified the displayed fix without checking the actual track."
+  },
+  {
+    "acn_num_ACN": 1766037,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. One flight attendant omitted the exit-row briefing, and the lead attendant missed the cross-check while handling a passenger mask issue."
+  },
+  {
+    "acn_num_ACN": 1767403,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. A fractured propeller blade lost a section in cruise, producing severe vibration. The report notes corrosion and a crack missed at inspection."
+  },
+  {
+    "acn_num_ACN": 1770405,
+    "prediction": "Human Factors",
+    "rationale": "The student applied excessive right brake after touchdown and steered off the runway before correcting."
+  },
+  {
+    "acn_num_ACN": 1773484,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The crew did not verify NAV engagement before departure and noticed runway-track mode late during a rapid climb and frequency change."
+  },
+  {
+    "acn_num_ACN": 1776048,
+    "prediction": "Human Factors",
+    "rationale": "The technician signed off the task without securing the cargo floorboards and bulkhead panel after the functional check."
+  },
+  {
+    "acn_num_ACN": 1776326,
+    "prediction": "Other",
+    "rationale": "A passenger repeatedly kept his mask off by appearing to eat or drink, creating a cabin health and compliance issue."
+  },
+  {
+    "acn_num_ACN": 1778276,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. Dispatch and the captain missed the destination tower closure NOTAM. Ambiguous MEL references and the notice's placement added workload."
+  },
+  {
+    "acn_num_ACN": 1783995,
+    "prediction": "Other",
+    "rationale": "AMBIGUOUS. The destination TRACON closed for cleaning on short notice. Dispatch's immediate direction to return increased crew workload."
+  },
+  {
+    "acn_num_ACN": 1785218,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The crew missed flap retraction and the climb check after traffic avoidance diverted attention, then accelerated with flaps still extended."
+  },
+  {
+    "acn_num_ACN": 1788934,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. A firm touchdown after power reduction led to a bounce and subsequent nose gear separation. The report does not establish a preexisting gear defect."
+  },
+  {
+    "acn_num_ACN": 1791059,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. VNAV allowed overspeed despite a lower programmed target and little tailwind. The underlying automation behavior was unconfirmed."
+  },
+  {
+    "acn_num_ACN": 1803817,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. The defer-in-place workflow failed to communicate prohibited cargo positions to loading and station operations. The exact notification failure was unconfirmed."
+  },
+  {
+    "acn_num_ACN": 1810486,
+    "prediction": "Human Factors",
+    "rationale": "Cargo handling personnel loaded dangerous goods without scanning or assigning them to the flight manifest."
+  },
+  {
+    "acn_num_ACN": 1812726,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. Departure issued an unexpected right-on-course instruction and the pilot followed it without clarifying, turning toward another departing aircraft."
+  },
+  {
+    "acn_num_ACN": 1812829,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. The right engine could not deliver commanded climb power after a fuel leak on the ground. Center-tank pump operation temporarily restored matching thrust."
+  },
+  {
+    "acn_num_ACN": 1813085,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. A second air conditioning pack fault left insufficient pressurization with one pack already deferred."
+  },
+  {
+    "acn_num_ACN": 1814090,
+    "prediction": "Other",
+    "rationale": "AMBIGUOUS. The wing was struck by an unseen hard object on approach. The damage suggested a drone, whose identity could not be confirmed."
+  }
+]

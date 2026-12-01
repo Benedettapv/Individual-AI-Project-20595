@@ -1,0 +1,130 @@
+{
+  "batch": 5,
+  "records": [
+    {
+      "acn_num_ACN": 1455937,
+      "predicted_problem": "Human Factors",
+      "rationale": "The captain overrode the load planner and boarded extra passengers after double-counting the children's weight allowance."
+    },
+    {
+      "acn_num_ACN": 1468377,
+      "predicted_problem": "Other",
+      "rationale": "A bird strike at rotation prompted concern about a window seal and a diversion."
+    },
+    {
+      "acn_num_ACN": 1486051,
+      "predicted_problem": "Aircraft",
+      "rationale": "The performance-data interface rejected uploads when the filed cruise altitude was below an arrival restriction; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1492981,
+      "predicted_problem": "Aircraft",
+      "rationale": "The engine suddenly lost power shortly after takeoff."
+    },
+    {
+      "acn_num_ACN": 1496204,
+      "predicted_problem": "Weather",
+      "rationale": "Calm winds prevented the balloon from reaching an open landing area; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1566991,
+      "predicted_problem": "Aircraft",
+      "rationale": "The trailing-edge flaps failed to reach commanded positions during both normal and alternate extension; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1569352,
+      "predicted_problem": "Procedure",
+      "rationale": "Traffic-management practices continued routing flights into a closing weather corridor despite unreliable military-airspace coordination; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1582412,
+      "predicted_problem": "Aircraft",
+      "rationale": "The nose-gear upper drag link fractured and prevented the gear from locking."
+    },
+    {
+      "acn_num_ACN": 1586695,
+      "predicted_problem": "Human Factors",
+      "rationale": "The captain continued below minimums without runway visibility despite the first officer's missed-approach call."
+    },
+    {
+      "acn_num_ACN": 1591945,
+      "predicted_problem": "Human Factors",
+      "rationale": "The single pilot chose to depart while ill and subsequently lost consciousness; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1592663,
+      "predicted_problem": "Other",
+      "rationale": "Legal VFR traffic outside controlled airspace conflicted with nearby instrument-approach paths."
+    },
+    {
+      "acn_num_ACN": 1596801,
+      "predicted_problem": "Other",
+      "rationale": "Unusable departure-frequency communications prevented clarification of an altitude clearance near rising terrain; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1600626,
+      "predicted_problem": "Other",
+      "rationale": "The departure routing's climb requirement exceeded the heavy aircraft's capability and forced vectors near traffic; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1601347,
+      "predicted_problem": "Aircraft",
+      "rationale": "An apparent alternator failure disabled the aircraft's installed radios."
+    },
+    {
+      "acn_num_ACN": 1602389,
+      "predicted_problem": "Human Factors",
+      "rationale": "Fuelers knowingly used a placarded inoperative refueling system despite the captain's instructions."
+    },
+    {
+      "acn_num_ACN": 1605556,
+      "predicted_problem": "Weather",
+      "rationale": "A rapidly advancing snow squall reduced visibility and forced a low-altitude return by the glider; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1606463,
+      "predicted_problem": "Human Factors",
+      "rationale": "The controller allowed an arriving aircraft's pattern to conflict with another aircraft's authorized orbit."
+    },
+    {
+      "acn_num_ACN": 1611925,
+      "predicted_problem": "Human Factors",
+      "rationale": "The controller's close arrival sequencing prompted the following pilot to go around, although a separation loss was disputed; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1613607,
+      "predicted_problem": "Other",
+      "rationale": "Drone activity near the runway forced a missed approach and holding."
+    },
+    {
+      "acn_num_ACN": 1615974,
+      "predicted_problem": "Human Factors",
+      "rationale": "Marshallers failed to use the published visible signaling technique and did not adequately guard the parking area; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1628645,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew became occupied with checklists and failed to monitor glideslope capture during descent; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1628734,
+      "predicted_problem": "Aircraft",
+      "rationale": "A fractured exhaust pipe released fumes and smoke into the cockpit."
+    },
+    {
+      "acn_num_ACN": 1630282,
+      "predicted_problem": "Human Factors",
+      "rationale": "A nonstandard reroute and insufficient intersector separation coordination converged arrivals at the same fix and altitude; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1638025,
+      "predicted_problem": "Aircraft",
+      "rationale": "A hidden electrical fire in the forward lavatory generated smoke and required evacuation."
+    },
+    {
+      "acn_num_ACN": 1649654,
+      "predicted_problem": "Human Factors",
+      "rationale": "An improvised paper packing repair concealed an inoperative parking-brake indication switch and created a fire risk; AMBIGUOUS."
+    }
+  ]
+}

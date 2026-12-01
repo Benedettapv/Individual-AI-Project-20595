@@ -1,0 +1,130 @@
+{
+  "batch": 2,
+  "records": [
+    {
+      "acn_num_ACN": 1121156,
+      "predicted_problem": "Human Factors",
+      "rationale": "Ground personnel removed the chocks without coordinating with the cockpit, while the parking brake was unset; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1121607,
+      "predicted_problem": "Human Factors",
+      "rationale": "ATC omitted a nearby traffic advisory before a close encounter triggered a TCAS descent."
+    },
+    {
+      "acn_num_ACN": 1124344,
+      "predicted_problem": "Aircraft",
+      "rationale": "The aircraft's display-select panel was installed upside down; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1124988,
+      "predicted_problem": "Aircraft",
+      "rationale": "The flight-management system indicated an incorrect descent profile and warned too late to meet the crossing restriction; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1128602,
+      "predicted_problem": "Aircraft",
+      "rationale": "Recurrent right-engine compressor stalls forced a return after maintenance had released the aircraft; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1138591,
+      "predicted_problem": "Aircraft",
+      "rationale": "The left engine failed during the takeoff roll."
+    },
+    {
+      "acn_num_ACN": 1166655,
+      "predicted_problem": "Other",
+      "rationale": "Conflicting ground radar and replay separation measurements prevented reliable assessment of aircraft spacing; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1170002,
+      "predicted_problem": "Other",
+      "rationale": "Unserviceable interfacility landlines prevented timely coordination of a medical-emergency flight."
+    },
+    {
+      "acn_num_ACN": 1170530,
+      "predicted_problem": "Aircraft",
+      "rationale": "The FMS prematurely sequenced past the departure turn and commanded a left turn instead of the required right turn; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1173978,
+      "predicted_problem": "Aircraft",
+      "rationale": "An aileron servo fault caused an unexpected roll and flight-control warning."
+    },
+    {
+      "acn_num_ACN": 1189445,
+      "predicted_problem": "Procedure",
+      "rationale": "Ambiguous runway-closure wording and conflicting safety-area operating policy caused confusion about mower clearance; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1202315,
+      "predicted_problem": "Human Factors",
+      "rationale": "The pilot forgot to switch on the transponder within the required airspace."
+    },
+    {
+      "acn_num_ACN": 1204727,
+      "predicted_problem": "Human Factors",
+      "rationale": "The controller overrode a correct handoff without checking the revised sector boundaries."
+    },
+    {
+      "acn_num_ACN": 1204994,
+      "predicted_problem": "Aircraft",
+      "rationale": "The instructor's failed oxygen-mask microphone prevented the descent request from reaching ATC before descent began; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1210446,
+      "predicted_problem": "Human Factors",
+      "rationale": "ATC issued close-in approach vectors and the distracted pilot overshot the centerline; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1224347,
+      "predicted_problem": "Human Factors",
+      "rationale": "The feeder controller vectored traffic beyond the localizer into another sector without the required coordination; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1224636,
+      "predicted_problem": "Human Factors",
+      "rationale": "The controller repeatedly issued taxi instructions during the crew's high-speed landing rollout."
+    },
+    {
+      "acn_num_ACN": 1225704,
+      "predicted_problem": "Other",
+      "rationale": "Airport LED runway lighting appeared to flash or disappear through the rotating propeller."
+    },
+    {
+      "acn_num_ACN": 1228666,
+      "predicted_problem": "Aircraft",
+      "rationale": "An abnormal gear-in-transit indication persisted despite down-and-locked indications; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1232193,
+      "predicted_problem": "Aircraft",
+      "rationale": "An apparent gear-switch electrical fault caused loss of navigation equipment and then all electrical power."
+    },
+    {
+      "acn_num_ACN": 1233727,
+      "predicted_problem": "Human Factors",
+      "rationale": "The pilot apparently failed to ensure the landing gear was extended before touchdown, although the sequence was uncertain; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1244859,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew selected the final-approach altitude while still over terrain requiring greater clearance."
+    },
+    {
+      "acn_num_ACN": 1252301,
+      "predicted_problem": "Human Factors",
+      "rationale": "The departure controller removed a speed restriction without informing the receiving sector, allowing traffic to converge; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1252397,
+      "predicted_problem": "Aircraft",
+      "rationale": "Unreliable airspeed and engine-control faults produced false stall warnings and autothrottle disconnection; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1252655,
+      "predicted_problem": "Human Factors",
+      "rationale": "The controller issued a conditional line-up instruction before the arriving aircraft had passed; AMBIGUOUS."
+    }
+  ]
+}

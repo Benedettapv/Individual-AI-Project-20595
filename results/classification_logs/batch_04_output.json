@@ -1,0 +1,130 @@
+{
+  "batch": 4,
+  "records": [
+    {
+      "acn_num_ACN": 1318061,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew's hand-flown circling descent brought the aircraft close enough to terrain to trigger a warning; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1318541,
+      "predicted_problem": "Human Factors",
+      "rationale": "The marshaller guided the A319 to the wrong aircraft stopping position near the jet bridge; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1325962,
+      "predicted_problem": "Aircraft",
+      "rationale": "The left main landing gear failed to lock and collapsed during rollout."
+    },
+    {
+      "acn_num_ACN": 1330358,
+      "predicted_problem": "Human Factors",
+      "rationale": "Maintenance omitted a required spoiler-lockout step despite repeated attempts to comply with the MEL; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1335543,
+      "predicted_problem": "Human Factors",
+      "rationale": "Operations failed to tell ramp personnel that the parking brake was unset after a hot-brake arrival; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1338341,
+      "predicted_problem": "Procedure",
+      "rationale": "Inadequate company training and cumbersome published app guidance hindered access to critical operational information; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1352657,
+      "predicted_problem": "Human Factors",
+      "rationale": "The captain taxied to the habitual deicing pad instead of the assigned pad amid poor crew coordination."
+    },
+    {
+      "acn_num_ACN": 1353385,
+      "predicted_problem": "Human Factors",
+      "rationale": "The upstream controller failed to place traffic at its coordinated altitude and the discrepancy was initially dismissed; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1354442,
+      "predicted_problem": "Aircraft",
+      "rationale": "The left inertial reference system failed and removed the captain's flight-display indications."
+    },
+    {
+      "acn_num_ACN": 1360219,
+      "predicted_problem": "Other",
+      "rationale": "Active military airspace was not shown to the controller handling weather deviations; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1366148,
+      "predicted_problem": "Aircraft",
+      "rationale": "The CPDLC connection failed to transfer automatically and the crew detected the missing logon late; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1368053,
+      "predicted_problem": "Human Factors",
+      "rationale": "Fuel planning or verification apparently failed to ensure adequate usable fuel before the engine stopped; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1416161,
+      "predicted_problem": "Human Factors",
+      "rationale": "Ground personnel failed to reconnect the nose-gear torque link and the crew missed it before takeoff; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1416372,
+      "predicted_problem": "Human Factors",
+      "rationale": "The captain mishandled descent and automation while ignoring the first officer's approach and go-around concerns."
+    },
+    {
+      "acn_num_ACN": 1416675,
+      "predicted_problem": "Weather",
+      "rationale": "Taxiway ice produced nil braking and caused the aircraft to skid despite a very low taxi speed; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1417960,
+      "predicted_problem": "Aircraft",
+      "rationale": "An aircraft electrical failure disabled radios and prompted a return that distracted tower controllers failed to observe; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1418615,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew omitted setting the parking brake and ground personnel removed chocks without coordination; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1419164,
+      "predicted_problem": "Weather",
+      "rationale": "Windshear required an escape maneuver that carried the aircraft toward prohibited airspace."
+    },
+    {
+      "acn_num_ACN": 1420902,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew mismanaged approach speed, automation, and monitoring during a high-and-fast arrival; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1426102,
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew mislocated the minimum-safe-altitude reference and descended too low near an obstacle at night; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1433441,
+      "predicted_problem": "Aircraft",
+      "rationale": "A faulty potable-water compressor produced smoke in the aft cabin."
+    },
+    {
+      "acn_num_ACN": 1436194,
+      "predicted_problem": "Human Factors",
+      "rationale": "The light-aircraft pilot inadvertently entered Class B airspace near the arriving jet; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1447163,
+      "predicted_problem": "Human Factors",
+      "rationale": "The flying pilot entered an unusual attitude while the captain was distracted from monitoring; AMBIGUOUS."
+    },
+    {
+      "acn_num_ACN": 1448940,
+      "predicted_problem": "Other",
+      "rationale": "Wake turbulence from the preceding B737 imposed an overpowering roll on the PC-12."
+    },
+    {
+      "acn_num_ACN": 1448941,
+      "predicted_problem": "Human Factors",
+      "rationale": "The helicopter crew assumed a runway departure instead of the cleared taxiway departure and turned toward traffic."
+    }
+  ]
+}

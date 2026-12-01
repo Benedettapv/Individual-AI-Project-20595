@@ -1,0 +1,3 @@
+acn_num_ACN,predicted_problem,rationale,Assessments.1_Primary Problem,exclusion_reason
+1202315,Human Factors,The pilot forgot to switch on the transponder within the required airspace.,,Missing expert primary-problem label; excluded from scoring by explicit user authorization
+1233727,Human Factors,"The pilot apparently failed to ensure the landing gear was extended before touchdown, although the sequence was uncertain; AMBIGUOUS.",,Missing expert primary-problem label; excluded from scoring by explicit user authorization

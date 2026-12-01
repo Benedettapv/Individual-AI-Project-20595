@@ -1,0 +1,408 @@
+{
+  "script": "src/06_inspect_errors.py",
+  "source_metrics_script": "src/04_evaluate.py",
+  "error_rows": 57,
+  "overall": {
+    "n": 198,
+    "correct": 141,
+    "errors": 57,
+    "accuracy": 0.7121212121212122,
+    "error_rate": 0.2878787878787879,
+    "macro_f1": 0.65694157420769,
+    "weighted_f1": 0.6953055164213101
+  },
+  "confusion_matrix": {
+    "rows": "true_problem",
+    "columns": "predicted_problem",
+    "labels": [
+      "Human Factors",
+      "Aircraft",
+      "Weather",
+      "Procedure",
+      "Other"
+    ],
+    "counts": [
+      [
+        62,
+        4,
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        43,
+        1,
+        1,
+        1
+      ],
+      [
+        3,
+        0,
+        6,
+        1,
+        2
+      ],
+      [
+        13,
+        3,
+        0,
+        14,
+        4
+      ],
+      [
+        13,
+        4,
+        0,
+        1,
+        16
+      ]
+    ]
+  },
+  "by_flight_phase": {
+    "Climb": {
+      "n": 19,
+      "correct": 14,
+      "errors": 5,
+      "accuracy": 0.7368421052631579,
+      "error_rate": 0.2631578947368421
+    },
+    "Climb; Cruise; Descent": {
+      "n": 1,
+      "correct": 1,
+      "errors": 0,
+      "accuracy": 1.0,
+      "error_rate": 0.0
+    },
+    "Climb; Initial Climb": {
+      "n": 2,
+      "correct": 1,
+      "errors": 1,
+      "accuracy": 0.5,
+      "error_rate": 0.5
+    },
+    "Cruise": {
+      "n": 19,
+      "correct": 14,
+      "errors": 5,
+      "accuracy": 0.7368421052631579,
+      "error_rate": 0.2631578947368421
+    },
+    "Cruise; Climb": {
+      "n": 1,
+      "correct": 1,
+      "errors": 0,
+      "accuracy": 1.0,
+      "error_rate": 0.0
+    },
+    "Cruise; Descent; Landing": {
+      "n": 1,
+      "correct": 1,
+      "errors": 0,
+      "accuracy": 1.0,
+      "error_rate": 0.0
+    },
+    "Descent": {
+      "n": 19,
+      "correct": 13,
+      "errors": 6,
+      "accuracy": 0.6842105263157895,
+      "error_rate": 0.3157894736842105
+    },
+    "Final Approach": {
+      "n": 17,
+      "correct": 12,
+      "errors": 5,
+      "accuracy": 0.7058823529411765,
+      "error_rate": 0.29411764705882354
+    },
+    "Final Approach; Landing": {
+      "n": 1,
+      "correct": 0,
+      "errors": 1,
+      "accuracy": 0.0,
+      "error_rate": 1.0
+    },
+    "Initial Approach": {
+      "n": 21,
+      "correct": 15,
+      "errors": 6,
+      "accuracy": 0.7142857142857143,
+      "error_rate": 0.2857142857142857
+    },
+    "Initial Climb": {
+      "n": 10,
+      "correct": 9,
+      "errors": 1,
+      "accuracy": 0.9,
+      "error_rate": 0.1
+    },
+    "Initial Climb; Climb": {
+      "n": 2,
+      "correct": 2,
+      "errors": 0,
+      "accuracy": 1.0,
+      "error_rate": 0.0
+    },
+    "Landing": {
+      "n": 18,
+      "correct": 14,
+      "errors": 4,
+      "accuracy": 0.7777777777777778,
+      "error_rate": 0.2222222222222222
+    },
+    "Missing": {
+      "n": 9,
+      "correct": 6,
+      "errors": 3,
+      "accuracy": 0.6666666666666666,
+      "error_rate": 0.3333333333333333
+    },
+    "Other all": {
+      "n": 1,
+      "correct": 1,
+      "errors": 0,
+      "accuracy": 1.0,
+      "error_rate": 0.0
+    },
+    "Parked": {
+      "n": 25,
+      "correct": 15,
+      "errors": 10,
+      "accuracy": 0.6,
+      "error_rate": 0.4
+    },
+    "Takeoff / Launch": {
+      "n": 11,
+      "correct": 8,
+      "errors": 3,
+      "accuracy": 0.7272727272727273,
+      "error_rate": 0.2727272727272727
+    },
+    "Taxi": {
+      "n": 21,
+      "correct": 14,
+      "errors": 7,
+      "accuracy": 0.6666666666666666,
+      "error_rate": 0.3333333333333333
+    }
+  },
+  "by_flight_conditions": {
+    "IMC": {
+      "n": 10,
+      "correct": 9,
+      "errors": 1,
+      "accuracy": 0.9,
+      "error_rate": 0.1
+    },
+    "Marginal": {
+      "n": 4,
+      "correct": 3,
+      "errors": 1,
+      "accuracy": 0.75,
+      "error_rate": 0.25
+    },
+    "Missing": {
+      "n": 83,
+      "correct": 57,
+      "errors": 26,
+      "accuracy": 0.6867469879518072,
+      "error_rate": 0.3132530120481928
+    },
+    "Mixed": {
+      "n": 4,
+      "correct": 4,
+      "errors": 0,
+      "accuracy": 1.0,
+      "error_rate": 0.0
+    },
+    "VMC": {
+      "n": 97,
+      "correct": 68,
+      "errors": 29,
+      "accuracy": 0.7010309278350515,
+      "error_rate": 0.29896907216494845
+    }
+  },
+  "confusion_pairs": [
+    {
+      "true_problem": "Other",
+      "predicted_problem": "Human Factors",
+      "count": 13
+    },
+    {
+      "true_problem": "Procedure",
+      "predicted_problem": "Human Factors",
+      "count": 13
+    },
+    {
+      "true_problem": "Human Factors",
+      "predicted_problem": "Aircraft",
+      "count": 4
+    },
+    {
+      "true_problem": "Other",
+      "predicted_problem": "Aircraft",
+      "count": 4
+    },
+    {
+      "true_problem": "Procedure",
+      "predicted_problem": "Other",
+      "count": 4
+    },
+    {
+      "true_problem": "Procedure",
+      "predicted_problem": "Aircraft",
+      "count": 3
+    },
+    {
+      "true_problem": "Weather",
+      "predicted_problem": "Human Factors",
+      "count": 3
+    },
+    {
+      "true_problem": "Aircraft",
+      "predicted_problem": "Human Factors",
+      "count": 2
+    },
+    {
+      "true_problem": "Human Factors",
+      "predicted_problem": "Other",
+      "count": 2
+    },
+    {
+      "true_problem": "Weather",
+      "predicted_problem": "Other",
+      "count": 2
+    },
+    {
+      "true_problem": "Aircraft",
+      "predicted_problem": "Other",
+      "count": 1
+    },
+    {
+      "true_problem": "Aircraft",
+      "predicted_problem": "Procedure",
+      "count": 1
+    },
+    {
+      "true_problem": "Aircraft",
+      "predicted_problem": "Weather",
+      "count": 1
+    },
+    {
+      "true_problem": "Human Factors",
+      "predicted_problem": "Procedure",
+      "count": 1
+    },
+    {
+      "true_problem": "Human Factors",
+      "predicted_problem": "Weather",
+      "count": 1
+    },
+    {
+      "true_problem": "Other",
+      "predicted_problem": "Procedure",
+      "count": 1
+    },
+    {
+      "true_problem": "Weather",
+      "predicted_problem": "Procedure",
+      "count": 1
+    }
+  ],
+  "examples": [
+    {
+      "acn_num_ACN": 1042429,
+      "true_raw_label": "Procedure",
+      "true_problem": "Procedure",
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew failed to provide the published advance notice that it could not fly a PRM approach.",
+      "contributing_factors": "Human Factors; Procedure",
+      "Report 1.2_Synopsis": "A80 Controller voiced concern regarding one airlines failure to provide timely coordination with ATC reference non participation in PRM procedures.",
+      "Report 1_Narrative": "A CRJ advised A80 on initial contact he was unable to shoot a PRM approach. The PRM USERS page in the approach plate book advises crews to let the Center know AT LEAST 100 miles out in case a crew isn't able to shoot an ILS/PRM approach. The ILS/PRM approach was on the ATL ATIS. A person on the wall said this wasn't the first time a CRJ crew has stated this late. They also alleged that on occasion CRJ crews would say this simply to get the far north runway and get to parking faster. This is the only reason I share this with you. This crew would have got 27L and been at their gate probably 8-10 minutes sooner if he had shot a PRM approach. I adjusted speed on several other arrivals and probably added a couple of minutes flying time per airplane behind to accommodate this aircraft. In all; the users (including CRJ) probably added 30-40 minutes of delay because of this request. Please share with these Carriers that if this is going on and it is UNACCEPTABLE. It adds to workload at a time when we don't need it.",
+      "Aircraft 1.9_Flight Phase": "Descent",
+      "Environment_Flight Conditions": "",
+      "is_ambiguous": false,
+      "mismatch_interpretation": "The prediction emphasizes failure to follow the published PRM-notification rule; the benchmark categorizes the coordination issue as Procedure. Both appear in the expert contributing factors."
+    },
+    {
+      "acn_num_ACN": 1803817,
+      "true_raw_label": "MEL",
+      "true_problem": "Procedure",
+      "predicted_problem": "Human Factors",
+      "rationale": "Required cargo-loading restrictions were not communicated or enforced before loading prohibited positions; AMBIGUOUS.",
+      "contributing_factors": "Aircraft; Human Factors; MEL; Procedure",
+      "Report 1.2_Synopsis": "Maintenance Technician reported communication errors between departments over a MEL that restricted cargo form being loaded within 5 feet of a damaged sidewall panel and which subsequently was loaded and flew in service.",
+      "Report 1_Narrative": "Aircraft X.  50-DIP (Defer In Place) LP XXXXXXX refers to a temporary repair carried out on a damaged sidewall lining in FWD (forward) cargo bay; location: 12L; panel number: 121EW. ECRA (Engineering Change Request Authority) 5011-01106 PART 1. (2) And PART 1A states: 'Notify load planner that no cargo is allowed at ULD (Unit Load Device) positions 11P; 12P; 11L; 12L; or 13L. Ensure that cargo must not be placed within 5 feet of the discrepant panel in the forward; Aft; IB; or OB directions. If required for weight and balance purposes; ballast can be loaded within the restricted area.' Aircraft X arrived at ZZZZ with 4 ULDs loaded in the prohibited positions 11L; 12L. To make matters worse position 11L contained a Self-Temperature Controlled Envirotainer - this has an integral battery pack immediately adjacent to the Temporary Repaired Sidewall Panel! There are serious safety concerns here. It appears this was not picked up by or prevented by any of the included departments.ZZZZ Maintenance Operations team reviewed this LP and ECRA because it auto generated LP XXXXXXY due to the M meter applied to the original LP XXXXXXX. Upon informing Station Operations it was apparent that they and Central Cargo Loading were not aware of ANY restrictions within the FWD cargo bay.So how did this arrive at ZZZ with ULDs in these prohibited positions? And why; with meters A (dispatch) and L (loading) applied to the 50-DIP LP XXXXXXX; were the relevant departments not made aware of this restriction; only Maintenance???? Is it because the meters were applied a DIP (Carry)? This issue does not seem to occur when an MEL is applied to an Aircraft.",
+      "Aircraft 1.9_Flight Phase": "Parked",
+      "Environment_Flight Conditions": "",
+      "is_ambiguous": true,
+      "mismatch_interpretation": "The prediction emphasizes the failure to communicate or enforce loading restrictions; the expert primary label is MEL, which the fixed mapping places in Procedure. The narrative leaves open whether the notification workflow itself failed."
+    },
+    {
+      "acn_num_ACN": 1754416,
+      "true_raw_label": "Staffing",
+      "true_problem": "Other",
+      "predicted_problem": "Human Factors",
+      "rationale": "The crew entered the runway without resolving an unclear CTAF call about opposite-direction departing traffic; AMBIGUOUS.",
+      "contributing_factors": "Environment - Non Weather Related; Staffing; Human Factors",
+      "Report 1.2_Synopsis": "Captain reported a GA aircraft departed in opposite direction while they were on the runway ready for takeoff. The Tower was closed at the time of the event.",
+      "Report 1_Narrative": "While taking Runway X for departure in ZZZ; we saw a single engine tail wheel GA aircraft climbing on the upwind leg and turning out to the north around midfield after taking off the opposite direction on Runway YY. We were unaware of this departing traffic until seeing them airborne at what I would guess 200 feet AGL. I stopped the aircraft around the runway numbers when I saw the airborne aircraft and we had not initiated our takeoff roll. They were most likely off the ground by the time we taxied onto the runway; but we could not see all the way to the opposite end due to runway slope. The GA aircraft made a CTAF radio call telling us he had self announced his intersection departure off Runway YY. We told them we were unaware they were taking off the opposite direction.The airport was uncontrolled at this time of day due to reduced Control Tower hours of operation. We were monitoring CTAF frequency while holding short of the runway and simultaneously getting our IFR clearance from Center. I remember hearing a call on CTAF but couldn't clearly understand it. This was further hindered by listening to both radios at the same time. I don't recall hearing any previous CTAF calls such as this other aircraft self announcing their taxi. When the other aircraft called us after taking off; my First Officer mentioned he believed to have heard the aircraft announce departure off Runway XX. The aircraft stated he announced an intersection takeoff for Runway YY. Main contributing factors were an airport that has enough traffic volume to require a Control Tower not having their Tower open; nice VFR weather for GA flying; the GA pilot not being clear about their intentions over CTAF or speaking up when we announced our takeoff intentions for the opposite runway; calm winds allowing for takeoff from either direction; and not pausing as a crew before taking the runway to verify we understood the unclear CTAF call and would be clear of conflicting traffic.I would assume the Control Tower is running a reduced schedule due to less air traffic than normal given the current coronavirus climate. It would be better if they were open at this time in the morning when Part 121 flights are scheduled. Self announcing on CTAF is everyone's responsibility at an uncontrolled airport. The GA aircraft could've been clearer about their intentions and made more calls. As a crew; we did our part by announcing our intentions; and that should  caught the attention of the opposite direction traffic. The only remaining factor that could've prevented this potential runway incursion would be for us to use good CRM by each focusing our listening attention on individual comm radios during situations requiring monitoring of both; and ensuring to verify that any unclear radio calls are not coming from any potentially conflicting traffic.",
+      "Aircraft 1.9_Flight Phase": "Taxi",
+      "Environment_Flight Conditions": "",
+      "is_ambiguous": true,
+      "mismatch_interpretation": "The prediction emphasizes unresolved CTAF communication and crew coordination; the benchmark emphasizes Staffing, mapped to Other, in an incident with reduced tower operating hours."
+    },
+    {
+      "acn_num_ACN": 1043846,
+      "true_raw_label": "Ambiguous",
+      "true_problem": "Other",
+      "predicted_problem": "Human Factors",
+      "rationale": "The pilot omitted the mandatory crossing altitude from the briefing after leaving the EFB in an unsuitable view.",
+      "contributing_factors": "Airspace Structure; Environment - Non Weather Related; Procedure",
+      "Report 1.2_Synopsis": "A Corporate pilot on approach to TEB Runway 6 was very busy; distracted by a TCAS; and because of workload did not cross DANDY at the mandatory 1;500 FT constraint.",
+      "Report 1_Narrative": "After getting the ATIS for TEB we briefed for the ILS to Runway 6 with the possibility of circling to Runway 1. The Controller had cleared us direct to VINGS Intersection and had descended us to 2;000 FT. ATC was very busy and there reports of geese in the area. Prior to reaching VINGS we were given a 090 heading to intercept and were cleared for the ILS to Runway 6 and told to contact the Tower. After crossing VINGS we maintained 2;000 FT until reaching glide slope intercept and then followed the glide slope. Just prior to DANDY we got a very brief TCAS TRAFFIC alert. I looked to my right and saw an aircraft climbing out of EWR. TCAS showed he was about 1;000 FT above our altitude and was not factor. My attention went back to the PFD in which I noticed we would be crossing DANDY on the glide slope. At that point I remembered from previous trips to TEB the 'mandatory 1;500 FT at DANDY.' We had not briefed this crossing in our approach briefing. I believe this occurred because of a lack of proficiency using the EFB in the aircraft. I have been using my iPad for Commercial Charts on the other aircraft I fly. I chose to use the EFB installed in this aircraft so as not to add more distractions in the cockpit. The EFB was left in the segmented view by the previous crewmember and I failed to change the view. In this case the profile segment was set to the briefing strip and not the profile view of the approach plate. Not seeing the profile view I failed to notice the mandatory crossing at DANDY Intersection.",
+      "Aircraft 1.9_Flight Phase": "Final Approach",
+      "Environment_Flight Conditions": "VMC",
+      "is_ambiguous": false,
+      "mismatch_interpretation": "The prediction emphasizes the missed altitude briefing and EFB view selection. The expert primary label is Ambiguous, which is forced into Other by the evaluation mapping, creating a mismatch even though the narrative describes pilot error."
+    },
+    {
+      "acn_num_ACN": 1019071,
+      "true_raw_label": "Human Factors",
+      "true_problem": "Human Factors",
+      "predicted_problem": "Aircraft",
+      "rationale": "A failed fuel-inlet gasket caused an engine shutdown, although a maintenance installation error remained possible; AMBIGUOUS.",
+      "contributing_factors": "Aircraft; Procedure; Human Factors",
+      "Report 1.2_Synopsis": "A Line Mechanic reports the left engine on a company B767-300 aircraft had shutdown on landing when the thrust reversers were deployed. A metal gasket he had installed between the fuel/oil cooler housing and the fuel 'In' tube connection to the fuel/oil cooler had failed.",
+      "Report 1_Narrative": "I Removed and Replaced (R/R) the Fuel Flow Transmitter on the Left-Hand Engine (# 1 Engine). This was due to an Engineering request that it be replaced since there was a history of high fuel consumption. When the Task was completed; I performed an Engine Run to [do] Operational/Leak Check of the engine. No faults were noted. The aircraft flew ZZZ to ZZZ1 with no faults. Upon landing on the return ZZZ1-ZZZ trip; when the Thrust Reversers were deployed; the Left-Hand Engine shut down. When the aircraft was inspected; it was discovered the gasket for the [Fuel] 'In' tube at the Fuel/Oil Cooler had failed. I had replaced the same gasket the night before as part of the Fuel Flow (F/F) Transmitter replacement. At this time I am not aware if this is the result of a gasket failure or procedural error on my part.",
+      "Aircraft 1.9_Flight Phase": "Landing",
+      "Environment_Flight Conditions": "",
+      "is_ambiguous": true,
+      "mismatch_interpretation": "The prediction prioritizes the observed gasket failure; the expert label is Human Factors. The reporter explicitly could not distinguish a defective gasket from an installation error, so the initiating cause remains uncertain."
+    },
+    {
+      "acn_num_ACN": 1002405,
+      "true_raw_label": "Weather",
+      "true_problem": "Weather",
+      "predicted_problem": "Human Factors",
+      "rationale": "The dispatcher refused to coordinate safer routing and alternates despite the captain's requests; AMBIGUOUS.",
+      "contributing_factors": "Airport; Company Policy; Weather; Staffing; Human Factors",
+      "Report 1.2_Synopsis": "The Captain of a yet to depart Eastbound Transpacific flight during extreme weather conditions voiced concern over conflicts between himself and a harried Dispatcher who was too overwhelmed with higher priority situations to discuss new routes and alternates for the flight.",
+      "Report 1_Narrative": "Our flight was being dispatched during severe weather events. The airport was experiencing moderate to severe turbulence and wind shear which was causing multiple diverts and go-arounds. The forecast was not to improve until well after we were gone. PIREPS from the inbound crews suggested a need to find a different route and altitude. One Captain said it was the worst he had ever seen. Needless to say we started a new plan to the route and altitudes. Dispatch had us on a track with moderate to severe turbulence forecast and our en route alternates; although legal; were not going to give us any help if we had a cargo fire and had to divert. I needed a new route and alternates. The response I got from Dispatch was 'I do not have time for this and since the planned route is legal just take it and leave me alone. I have other more important problems like the diverts.' My reaction was I cannot believe what I just heard. I tried again explaining that we needed alternates that worked for us and also a new route possibly south. Again; I was stonewalled. Dispatch said there was '...no time to take a look at a new route or alternates and once again to leave me alone as I have no time for you.'I called back at least half a dozen times trying my best to get some help from our Dispatcher. All the pilots in the room were listening to this and we figured out that we were all on our own and that the flight planning is going to be on us. Dispatch had decided that we were not important enough to help out in a situation that really needed extra care in planning and coordinating.I really hope this is an isolated incident. Dispatch markets themselves as the 'go to' guys in time of need. Today; we lost them completely. And we were told in no uncertain terms that we were to go away and take what was filed. Do not think; do not plan; and do not mutually agree on a safe plan. This is UNACCEPTABLE. International operations half way around the world need particular care in planning and conducting a safe dispatch and flight.",
+      "Aircraft 1.9_Flight Phase": "Parked",
+      "Environment_Flight Conditions": "",
+      "is_ambiguous": true,
+      "mismatch_interpretation": "The prediction prioritizes the dispatcher's refusal to coordinate safer routing; the benchmark prioritizes Weather. Severe weather triggered the planning conflict, while the narrative strongly criticizes the human response."
+    }
+  ],
+  "interpretation_note": "Agent interpretations based on complete source narratives, rationales, and target metadata; not confirmed expert explanations, representative sampling, or label corrections.",
+  "model_analysis_log": {
+    "model": "Current Codex session; exact runtime model identifier unavailable",
+    "prompt": "Inspect the misclassified workbook and explain six concrete mismatches using raw and mapped true labels, predictions, rationales, and narrative evidence. Do not relabel or infer the expert's undocumented reasoning as fact.",
+    "selection": "Two Procedure-to-Human-Factors examples, two Other-to-Human-Factors examples, one Human-Factors-to-Aircraft example, and one Weather-to-Human-Factors example; purposive illustration, not a random audit.",
+    "output": "The examples' mismatch_interpretation fields in this file",
+    "randomness": "No random sampling or external model API calls; session generation seed unavailable"
+  }
+}

@@ -1,0 +1,127 @@
+[
+  {
+    "acn_num_ACN": 994070,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The crew read back 3,500 feet after hearing the wrong altitude, and the controller did not correct the readback."
+  },
+  {
+    "acn_num_ACN": 996943,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The crew set both primary altimeters to the flight number value of 30.39 and missed the error during the checklist amid static and high workload."
+  },
+  {
+    "acn_num_ACN": 997454,
+    "prediction": "Aircraft",
+    "rationale": "The right electrical bus failed to transfer from APU power to both the engine generator and ground power."
+  },
+  {
+    "acn_num_ACN": 1002405,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The dispatcher repeatedly declined to review the route and alternates while handling weather-related diversions."
+  },
+  {
+    "acn_num_ACN": 1004144,
+    "prediction": "Other",
+    "rationale": "A suspected weather balloon passed close to the nose and distracted the crew from the next crossing restriction."
+  },
+  {
+    "acn_num_ACN": 1011022,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. The merged carrier's inspection list required a torque arm inspection that the brake-change task documents omitted. Inadequate training and schedule pressure compounded the mismatch."
+  },
+  {
+    "acn_num_ACN": 1018301,
+    "prediction": "Aircraft",
+    "rationale": "A split hose in the wheel well caused the green hydraulic system to lose pressure."
+  },
+  {
+    "acn_num_ACN": 1019071,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. The fuel/oil cooler inlet gasket failed and the engine shut down. The report could not establish whether installation contributed."
+  },
+  {
+    "acn_num_ACN": 1019692,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The crew descended after the controller withheld clearance, triggering a conflict alert during weather deviations. The emergency reason was unclear to ATC."
+  },
+  {
+    "acn_num_ACN": 1028741,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The controller turned and descended the CRJ toward another arrival without allowing for its wider turn off the new STAR."
+  },
+  {
+    "acn_num_ACN": 1030745,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. Repeated vectors off and back onto a restriction-heavy VNAV arrival created conflicting operational demands. The report identifies a recurring problem with how the profile is used."
+  },
+  {
+    "acn_num_ACN": 1042429,
+    "prediction": "Human Factors",
+    "rationale": "The crew reported inability to fly the PRM approach on initial TRACON contact, after the published 100-mile coordination point."
+  },
+  {
+    "acn_num_ACN": 1043846,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The pilot left the EFB in a view that hid the profile and omitted the mandatory DANDY altitude from the briefing. A TCAS alert added distraction."
+  },
+  {
+    "acn_num_ACN": 1044438,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The pilot maneuvered close to V81 during aerobatics without ATC coordination. Local frequency practices limited awareness of transiting traffic."
+  },
+  {
+    "acn_num_ACN": 1052633,
+    "prediction": "Aircraft",
+    "rationale": "The trailing-edge flaps stopped near position 1 with an asymmetry after the crew selected flaps 5."
+  },
+  {
+    "acn_num_ACN": 1065803,
+    "prediction": "Aircraft",
+    "rationale": "Maintenance found inoperative overwing escape slides that had produced no cockpit fault indication."
+  },
+  {
+    "acn_num_ACN": 1079627,
+    "prediction": "Aircraft",
+    "rationale": "The right engine suffered an in-flight failure marked by a bang, vibration and high exhaust gas temperature."
+  },
+  {
+    "acn_num_ACN": 1082103,
+    "prediction": "Aircraft",
+    "rationale": "The number two throttle jammed in cruise, apparently because moisture froze in its cable."
+  },
+  {
+    "acn_num_ACN": 1082663,
+    "prediction": "Procedure",
+    "rationale": "The operator's repeated assignment of an identical call sign to two concurrently active flights disrupted tracking and communications."
+  },
+  {
+    "acn_num_ACN": 1091810,
+    "prediction": "Aircraft",
+    "rationale": "The retractable gear failed to extend using both normal controls and the emergency pump."
+  },
+  {
+    "acn_num_ACN": 1095976,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. Controllers transferred and routed the aircraft before it reached the required altitude. They disputed the routing remedy amid unreliable low-altitude radio and radar coverage."
+  },
+  {
+    "acn_num_ACN": 1096602,
+    "prediction": "Aircraft",
+    "rationale": "The nose gear failed to extend despite cycling and emergency extension attempts."
+  },
+  {
+    "acn_num_ACN": 1098189,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. A yaw damper failure began the sequence, and a flap malfunction and delayed crew diagnosis complicated the approaches."
+  },
+  {
+    "acn_num_ACN": 1111436,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The following crew lost visual contact as its aircraft climbed faster, and the controller called traffic before issuing a separation vector."
+  },
+  {
+    "acn_num_ACN": 1116261,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. The installed wiring bundle could not achieve the specified clearance from the APU fuel inlet line. The report gives no explanation for the routing constraint."
+  }
+]

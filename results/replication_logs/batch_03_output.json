@@ -1,0 +1,127 @@
+[
+  {
+    "acn_num_ACN": 1261563,
+    "prediction": "Other",
+    "rationale": "A catering truck entered the taxiway in the aircraft's path and forced an emergency stop."
+  },
+  {
+    "acn_num_ACN": 1266489,
+    "prediction": "Procedure",
+    "rationale": "The scheduling pattern required a rapid shift from early starts to overnight duty despite the carrier's stated fatigue risk assessment process."
+  },
+  {
+    "acn_num_ACN": 1267305,
+    "prediction": "Weather",
+    "rationale": "Unexpected severe turbulence in a scattered cloud layer threw occupants upward. Unfastened passenger restraints increased exposure to injury."
+  },
+  {
+    "acn_num_ACN": 1270496,
+    "prediction": "Other",
+    "rationale": "Matches packed beside a striker strip ignited in checked baggage before the bag was loaded."
+  },
+  {
+    "acn_num_ACN": 1276539,
+    "prediction": "Other",
+    "rationale": "AMBIGUOUS. Ground ATC automation routed the handoff to the sector for the eventual flight level instead of the temporary one. Staffing and controller workload also contributed."
+  },
+  {
+    "acn_num_ACN": 1280354,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The pilot looked toward an unexpected intersection departure while entering the runway, drifted off centerline and struck a light."
+  },
+  {
+    "acn_num_ACN": 1282060,
+    "prediction": "Human Factors",
+    "rationale": "The pilot climbed VFR into positive control airspace before obtaining the required IFR clearance."
+  },
+  {
+    "acn_num_ACN": 1282589,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. Reserve assignment and access to proficiency flying left a newly qualified captain with few recent landings. Difficult weather exposed the proficiency concern."
+  },
+  {
+    "acn_num_ACN": 1282914,
+    "prediction": "Procedure",
+    "rationale": "The published NOTAM showed the destination VOR out of service, prompting a reroute even though ATC reported it available and the crew identified it."
+  },
+  {
+    "acn_num_ACN": 1282959,
+    "prediction": "Other",
+    "rationale": "AMBIGUOUS. The ground-issued electronic clearance carried a different departure from the one ATC expected after a flight-number suffix change. The source of the mismatch was unconfirmed."
+  },
+  {
+    "acn_num_ACN": 1284266,
+    "prediction": "Human Factors",
+    "rationale": "The captain put a cat carrier on the flight deck against company policy and over the first officer's objections about the exit and allergy."
+  },
+  {
+    "acn_num_ACN": 1285199,
+    "prediction": "Weather",
+    "rationale": "AMBIGUOUS. Thunderstorm wind shear directly caused extreme speed and bank excursions after the turn away from the cell came late."
+  },
+  {
+    "acn_num_ACN": 1288316,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. There was no standard notification when tower switched from RNAV departures to headings, and departure control assumed the second aircraft was on the RNAV track."
+  },
+  {
+    "acn_num_ACN": 1289858,
+    "prediction": "Aircraft",
+    "rationale": "An engine shuddered and stopped running in cruise."
+  },
+  {
+    "acn_num_ACN": 1290283,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. Approach did not answer repeated calls or turn the aircraft onto final while the controllers were reportedly in a briefing. The crew could not confirm the cause of the silence."
+  },
+  {
+    "acn_num_ACN": 1293295,
+    "prediction": "Human Factors",
+    "rationale": "The crew set flaps 8 in place of the required flaps 20 and missed the configuration during its checks."
+  },
+  {
+    "acn_num_ACN": 1296985,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The crew continued an unstable approach despite excess sink and speed. A tailwind and reduced fuel after delays added pressure."
+  },
+  {
+    "acn_num_ACN": 1299093,
+    "prediction": "Human Factors",
+    "rationale": "A technician left MEL paperwork in the work area, where it migrated into the rudder cables and caused binding."
+  },
+  {
+    "acn_num_ACN": 1303695,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. Maintenance suspected the APU as the cabin smoke source. A previous oil-pressure write-up and questions about maintenance guidance left the exact origin uncertain."
+  },
+  {
+    "acn_num_ACN": 1307130,
+    "prediction": "Procedure",
+    "rationale": "AMBIGUOUS. The simultaneous departure design paired an RNAV track with a heading leg that allowed crosswind drift toward the other departure."
+  },
+  {
+    "acn_num_ACN": 1308918,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. An inadvertently low selected altitude and acceptance of a fast, steep intercept contributed to the unstable approach. Fatigue and speed-mode uncertainty compounded it."
+  },
+  {
+    "acn_num_ACN": 1311967,
+    "prediction": "Aircraft",
+    "rationale": "AMBIGUOUS. An inoperative FMS and a pressurization system requiring manual control led the captain to refuse the aircraft."
+  },
+  {
+    "acn_num_ACN": 1312210,
+    "prediction": "Human Factors",
+    "rationale": "AMBIGUOUS. The controller assigned converging departures the same altitude based on expected climbs, and the adjacent sector did not transfer one aircraft to the receiving frequency in time."
+  },
+  {
+    "acn_num_ACN": 1313391,
+    "prediction": "Human Factors",
+    "rationale": "The ground controller cleared an aircraft across the runway while another aircraft was on short final."
+  },
+  {
+    "acn_num_ACN": 1317399,
+    "prediction": "Other",
+    "rationale": "AMBIGUOUS. An unidentified aircraft climbing underneath the arrival triggered a resolution advisory. The report does not establish why the traffic converged."
+  }
+]
