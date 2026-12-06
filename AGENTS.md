@@ -18,5 +18,5 @@ Standing instructions for this project. Loaded in full at the start of every ses
 ## Rules added after mistakes
 8. Process long narrative texts in small batches (<= 25 rows) and verify full text delivery before checkpointing (M1).
 9. Filter out missing target labels before drawing evaluation samples, and halt rather than silently impute if missing targets appear (M2).
-10. Flag multi-factor or uncertain classifications as `AMBIGUOUS` rather than forcing uncalibrated `Human Factors` labels (M3).
+10. Assign exactly one of the five allowed categories. Flag multi-factor or uncertain classifications by including AMBIGUOUS in the rationale, rather than automatically defaulting to Human Factors (M3).
 11. Verify dataset row counts programmatically and log user-declared vs. runtime-verified model metadata separately (M4).
