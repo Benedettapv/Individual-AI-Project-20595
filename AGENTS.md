@@ -8,7 +8,7 @@ Standing instructions for this project. Loaded in full at the start of every ses
 
 ## Rules (starter rules from the brief)
 1. Never modify anything in `data/raw/`.
-2. Never inspect or read ground-truth target columns (`Assessments.1_Primary Problem`, `Assessments_Contributing Factors / Situations`) in `data/raw/` or `ground_truth_200.xlsx` until the evaluation step.
+2. 2. Never inspect or read ground-truth target columns (`Assessments.1_Primary Problem`, `Assessments_Contributing Factors / Situations`) in `data/raw/` or `ground_truth_200.xlsx` during classification or replication. Access is permitted only during dataset preparation, codebook example selection, and final evaluation.
 3. After every filter, merge or drop, print the number of rows and the reason.
 4. Every number in a write-up comes from a file in `results/`; name the script that made it.
 5. Follow `plan.md`. Ask before changing anything in it, and list every analysis choice you make.
