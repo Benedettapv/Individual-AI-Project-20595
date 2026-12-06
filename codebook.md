@@ -20,7 +20,7 @@ For each report, assign **exactly one** primary root-cause label from the 5 allo
 3. **Aircraft vs. Other (Equipment):** On-board aircraft hardware, software/EFB apps, and wrong aircraft parts belong to `Aircraft` (e.g., ACN 1868292, ACN 1301114). Ground-based ATC radar, ground radio infrastructure, airport layout/traffic congestion, and staffing belong to `Other` (e.g., ACN 1083956, ACN 1265923, ACN 1746005).
 4. **Wake Turbulence vs. Weather:** Atmospheric turbulence is `Weather`; wake turbulence caused by another aircraft is `Other` (ACN 1841835).
 5. **Ambiguous / Multi-factor reports:** When `Report 1_Narrative` mentions multiple contributing factors (such as a dangerous ATC clearance where both controller and pilot share blame, e.g., ACN 1051121), assign the single closest primary category (`Human Factors` if driven by active controller/pilot judgment) and note `"AMBIGUOUS"` in the rationale column.
-6. **Strict output format:** Return ONLY one of the 5 exact category names (`Human Factors`, `Aircraft`, `Weather`, `Procedure`, `Other`).
+6. **Strict output format:** The predicted_problem field must contain exactly one of the five allowed category names (Human Factors, Aircraft, Weather, Procedure, Other). Provide a separate rationale, including AMBIGUOUS when appropriate.
 
 ## Model
 - **Agent & Classifier:** OpenAI Codex CLI (`gpt-6.1-sol`)
