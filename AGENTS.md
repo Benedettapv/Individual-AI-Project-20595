@@ -20,3 +20,4 @@ Standing instructions for this project. Loaded in full at the start of every ses
 9. Filter out missing target labels before drawing evaluation samples, and halt rather than silently impute if missing targets appear (M2).
 10. Assign exactly one of the five allowed categories. Flag multi-factor or uncertain classifications by including AMBIGUOUS in the rationale, rather than automatically defaulting to Human Factors (M3).
 11. Verify dataset row counts programmatically and log user-declared vs. runtime-verified model metadata separately (M4).
+12. During blind classification or replication, access only approved input files and classification instructions. Do not read mistakes.md, previous predictions, evaluation results, or audited test examples before locking predictions. Restart the session if context contamination occurs (M5).
